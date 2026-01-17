@@ -100,10 +100,13 @@ if uploaded_file is not None:
             st.pyplot(fig)
 
         with st.expander("Phik корреляция"):
-            fig, ax = plt.subplots(figsize=(14, 14))
-            ph = df_inference.phik_matrix()
-            sns.heatmap(ph, cmap="Blues", annot=True, ax=ax)
-            st.pyplot(fig)
+            if df_inference.shape[0] > 1:
+                fig, ax = plt.subplots(figsize=(14, 14))
+                ph = df_inference.phik_matrix()
+                sns.heatmap(ph, cmap="Blues", annot=True, ax=ax)
+                st.pyplot(fig)
+            else:
+                "PhiK matrix содержит только NaN, так как недостаточно данных"
 
         with st.expander("Boxplot для числовых признаков"):
             for col in numeric_df.columns:
