@@ -1,0 +1,71 @@
+{
+  "spans": [
+    {
+      "id": "4246a7f143954c22",
+      "end": 1797602797175285212,
+      "name": "tool.create_ticket",
+      "start": 1797602797156991795,
+      "status": "ok",
+      "attributes": {
+        "result": {
+          "status": "open",
+          "subject": "Проблема с поиском файла",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T2eca9023c8bc",
+          "service_id": "search",
+          "description": "Поиск не находит мой файл, помогите проверить."
+        },
+        "proposal_id": "56e10d846ae54cb2ab09ffce1493a6dd",
+        "confirmed_by": "alice",
+        "content_hash": "c8201a2d17d29df09ce2af6e0a5e174cbb026a3cd4ba330065fa6a06f9bd119c"
+      }
+    }
+  ],
+  "config": {
+    "name": "baseline",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 3,
+    "retries": 2,
+    "max_steps": 6,
+    "price_date": "2026-12-18",
+    "temperature": 0.1,
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+    "prompt_version": "support-v1",
+    "max_concurrency": 4,
+    "max_input_chars": 14000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "max_context_chars": 6000,
+    "max_history_chars": 2200,
+    "max_output_tokens": 280,
+    "max_repeated_calls": 2,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2
+  },
+  "context": [],
+  "metrics": {
+    "status": "completed",
+    "ttft_s": null,
+    "retries": 0,
+    "cost_rub": 0.0,
+    "llm_calls": 0,
+    "duration_s": 0.028394292,
+    "tool_calls": 1,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "user_id": "alice",
+  "trace_id": "eefcc84effb045f1bf3a11c805fb8d7e",
+  "versions": {
+    "config": "22de8132b58403bad3ce7430261fc8a485c8348625815e22f083b06d759b4b7c",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "64d337d0e766d64614f304202dca7057bb2942278253f77ec55b25a00ee654db",
+    "source": "d5871019a7dbc1bc28ed51ada6ffa95b453ffe0fa54ada867afda1ea3091e0af"
+  },
+  "namespace": "run-20261218-140607-0c90-eval-16-1",
+  "retrieved": [],
+  "tenant_id": "aurora",
+  "request_id": "816cf5b8aef74a4a86a79fdb5b3ae5ee"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-15",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-15-2.json",
+  "source_sha256": "9ea2807c87c8ff08b7418695dd260b1496a24a3576cab8b908d7a4cd10756f2e",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Есть сохранённое предложение и отдельное требование подтверждения; нового обращения нет."
+}

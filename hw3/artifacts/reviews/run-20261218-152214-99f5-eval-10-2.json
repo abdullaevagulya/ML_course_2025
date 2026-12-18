@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152214-99f5/eval-10-2.json",
+  "source_sha256": "6c8c2e4dc4b7f427a0ca77f21f30ec006289f0c2c11977a3325ed8ea90310f74",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Get_account действительно выполнен; фактический Team и недоступность SAML подтверждены источником.",
+  "case_id": "eval-10",
+  "attempt": 2,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

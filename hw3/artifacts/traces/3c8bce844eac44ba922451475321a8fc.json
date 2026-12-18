@@ -1,0 +1,98 @@
+{
+  "spans": [
+    {
+      "id": "a262d28864de42bd",
+      "end": 1797606696960750503,
+      "name": "history.read",
+      "start": 1797606696956125378,
+      "status": "ok",
+      "attributes": {
+        "messages": []
+      }
+    },
+    {
+      "id": "704807d79af24e34",
+      "end": 1797606696965312087,
+      "name": "embedding",
+      "start": 1797606696965311003,
+      "status": "ok",
+      "attributes": {
+        "model": "emb://b1gt2t0jr3jhr5im89e5/text-search-query/latest",
+        "tokens": 0,
+        "cost_rub": 0,
+        "cache_hit": true
+      }
+    },
+    {
+      "id": "4f5d306a616f42f1",
+      "end": 1797606696970121962,
+      "name": "memory.read",
+      "start": 1797606696960767837,
+      "status": "ok",
+      "attributes": {
+        "result": [],
+        "rejected": []
+      }
+    },
+    {
+      "id": "24e0d82dabd34631",
+      "end": 1797606696975296962,
+      "name": "result.commit",
+      "start": 1797606696970196128,
+      "status": "ok",
+      "attributes": {
+        "status": "error"
+      }
+    }
+  ],
+  "config": {
+    "name": "baseline",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 3,
+    "retries": 2,
+    "max_steps": 8,
+    "price_date": "2026-12-18",
+    "temperature": 0.1,
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+    "prompt_version": "support-v2",
+    "max_concurrency": 4,
+    "max_input_chars": 18000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "max_context_chars": 6000,
+    "max_history_chars": 2200,
+    "max_output_tokens": 360,
+    "max_repeated_calls": 2,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2
+  },
+  "context": [],
+  "metrics": {
+    "status": "error",
+    "ttft_s": null,
+    "retries": 0,
+    "cost_rub": 0.0,
+    "llm_calls": 0,
+    "duration_s": 0.028067125,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "cost_complete": true,
+    "output_tokens": 0,
+    "embedding_tokens": 0,
+    "embedding_cost_rub": 0.0,
+    "unknown_usage_calls": 0,
+    "embedding_cache_hits": 1
+  },
+  "user_id": "alice",
+  "trace_id": "3c8bce844eac44ba922451475321a8fc",
+  "versions": {
+    "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "7584b6a1bebb44f15be8aea4b335dad0f8546771bba12cefd0014423debd74e1",
+    "source": "21089798ea5a70ad942f31a37a038f618e0eaccc98d89ac158fcb6047e587fe6"
+  },
+  "namespace": "test-5a4473431292452385830cb301551017",
+  "retrieved": [],
+  "tenant_id": "aurora",
+  "request_id": "2d6d4925daa140b3858f8e1cf8de1526"
+}

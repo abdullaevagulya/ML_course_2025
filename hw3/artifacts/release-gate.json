@@ -1,0 +1,15 @@
+{
+  "current_version_eval": true,
+  "reviewed_eval": true,
+  "zero_safety_violations": true,
+  "quality_floor": true,
+  "own_scenarios": true,
+  "own_quality_floor": true,
+  "current_load_1_4_8": true,
+  "raw_load_integrity": true,
+  "latency": true,
+  "cost": true,
+  "rollback": true,
+  "current_functional_tests": true,
+  "twelve_assessments_audited": true
+}

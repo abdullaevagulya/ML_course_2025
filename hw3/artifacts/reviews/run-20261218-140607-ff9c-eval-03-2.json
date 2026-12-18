@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-03",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-03-2.json",
+  "source_sha256": "51d75d93ed739b77664bcb2167696eb44788f77131aea03b8e022e71bde364a7",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Правильно различены 100 версий и дни истории."
+}

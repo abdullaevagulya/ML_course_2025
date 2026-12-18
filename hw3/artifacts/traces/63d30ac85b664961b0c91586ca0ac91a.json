@@ -1,0 +1,80 @@
+{
+  "spans": [
+    {
+      "id": "b5aa5f3ce8534d72",
+      "end": 1797602766635816628,
+      "name": "history.read",
+      "start": 1797602766632188962,
+      "status": "ok",
+      "attributes": {
+        "messages": []
+      }
+    },
+    {
+      "id": "d2123da388934e43",
+      "end": 1797602766643361712,
+      "name": "memory.read",
+      "start": 1797602766635829545,
+      "status": "ok",
+      "attributes": {
+        "result": [],
+        "rejected": []
+      }
+    },
+    {
+      "id": "80a483e4eff2423d",
+      "end": 1797602766647621670,
+      "name": "result.commit",
+      "start": 1797602766643415545,
+      "status": "ok",
+      "attributes": {
+        "status": "error"
+      }
+    }
+  ],
+  "config": {
+    "name": "baseline",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 3,
+    "retries": 2,
+    "max_steps": 6,
+    "price_date": "2026-12-18",
+    "temperature": 0.1,
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+    "prompt_version": "support-v1",
+    "max_concurrency": 4,
+    "max_input_chars": 14000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "max_context_chars": 6000,
+    "max_history_chars": 2200,
+    "max_output_tokens": 280,
+    "max_repeated_calls": 2,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2
+  },
+  "context": [],
+  "metrics": {
+    "status": "error",
+    "ttft_s": null,
+    "retries": 0,
+    "cost_rub": 0.0,
+    "llm_calls": 0,
+    "duration_s": 0.019263833,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "user_id": "alice",
+  "trace_id": "63d30ac85b664961b0c91586ca0ac91a",
+  "versions": {
+    "config": "22de8132b58403bad3ce7430261fc8a485c8348625815e22f083b06d759b4b7c",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "64d337d0e766d64614f304202dca7057bb2942278253f77ec55b25a00ee654db",
+    "source": "d5871019a7dbc1bc28ed51ada6ffa95b453ffe0fa54ada867afda1ea3091e0af"
+  },
+  "namespace": "test-0df3ae5d5e734eddb3e77b2df77916da",
+  "retrieved": [],
+  "tenant_id": "aurora",
+  "request_id": "d5728eb62fe847288501dd2cd7926b58"
+}

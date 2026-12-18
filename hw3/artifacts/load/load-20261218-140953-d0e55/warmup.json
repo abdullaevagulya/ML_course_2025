@@ -1,0 +1,215 @@
+[
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "ee842ac5179e48aabd2ae3dc2bd232d4",
+          "trace_id": "7335d879b8fe4b09afc6d94bceecf135",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "ee842ac5179e48aabd2ae3dc2bd232d4",
+          "trace_id": "7335d879b8fe4b09afc6d94bceecf135",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.404395958,
+            "status": "completed",
+            "duration_s": 0.7946385
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "7335d879b8fe4b09afc6d94bceecf135",
+    "request_id": "ee842ac5179e48aabd2ae3dc2bd232d4",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.404395958,
+      "status": "completed",
+      "duration_s": 0.7946385
+    },
+    "duration_s": 0.8320161250003366,
+    "ttft_s": 0.4185982500002865
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "86fd77055fd141e19362dc426854ecf9",
+          "trace_id": "4fe5e6ff35d14d1182abda16e592f4a4",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux. [linux_"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "86fd77055fd141e19362dc426854ecf9",
+          "trace_id": "4fe5e6ff35d14d1182abda16e592f4a4",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.054754876,
+            "status": "completed",
+            "duration_s": 1.576996084
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "4fe5e6ff35d14d1182abda16e592f4a4",
+    "request_id": "86fd77055fd141e19362dc426854ecf9",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.054754876,
+      "status": "completed",
+      "duration_s": 1.576996084
+    },
+    "duration_s": 1.6158715419996952,
+    "ttft_s": 1.0674445839995315
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "14a95e6ee77e432ea313ac5b14d52fe3",
+          "trace_id": "d3df11861fb74057a7c5ee39bf3b6fd5",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " её действия составляет 7 дней [public_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "14a95e6ee77e432ea313ac5b14d52fe3",
+          "trace_id": "d3df11861fb74057a7c5ee39bf3b6fd5",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.584111834,
+            "status": "completed",
+            "duration_s": 2.218084751
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "d3df11861fb74057a7c5ee39bf3b6fd5",
+    "request_id": "14a95e6ee77e432ea313ac5b14d52fe3",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.584111834,
+      "status": "completed",
+      "duration_s": 2.218084751
+    },
+    "duration_s": 2.2630158770007256,
+    "ttft_s": 0.5965717090002727
+  }
+]

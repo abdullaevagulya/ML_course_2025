@@ -1,0 +1,221 @@
+[
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "5b9e0907197c44a28bc1cd1c0a434de6",
+          "trace_id": "93e3a8423f384bf8b4fb91f9340deb2f",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "5b9e0907197c44a28bc1cd1c0a434de6",
+          "trace_id": "93e3a8423f384bf8b4fb91f9340deb2f",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.48685075,
+            "status": "completed",
+            "duration_s": 0.708347042
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "93e3a8423f384bf8b4fb91f9340deb2f",
+    "request_id": "5b9e0907197c44a28bc1cd1c0a434de6",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.48685075,
+      "status": "completed",
+      "duration_s": 0.708347042
+    },
+    "duration_s": 0.7419052499999452,
+    "ttft_s": 0.49733049999940704
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "58d9c49714da4b7cbe54c65d849ae067",
+          "trace_id": "1fea0dda92f64972aafb7a6eb07cef8a",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux."
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "58d9c49714da4b7cbe54c65d849ae067",
+          "trace_id": "1fea0dda92f64972aafb7a6eb07cef8a",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.443637334,
+            "status": "completed",
+            "duration_s": 2.018527709
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "1fea0dda92f64972aafb7a6eb07cef8a",
+    "request_id": "58d9c49714da4b7cbe54c65d849ae067",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.443637334,
+      "status": "completed",
+      "duration_s": 2.018527709
+    },
+    "duration_s": 2.0537822099995537,
+    "ttft_s": 1.4563155010000628
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "49bc92b35e1c40bebba29e21680250dc",
+          "trace_id": "9b90eeb547644f689bf1b3040ce21d27",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " доступны, но организация Aurora запретила их внутренним правилом. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и создавать её может только"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " администратор организации [document_"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "id public_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "49bc92b35e1c40bebba29e21680250dc",
+          "trace_id": "9b90eeb547644f689bf1b3040ce21d27",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 59,
+            "cost_rub": 1.554,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.5612685,
+            "status": "completed",
+            "duration_s": 2.498784209
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и создавать её может только администратор организации [document_id public_links v2].",
+    "status": "completed",
+    "trace_id": "9b90eeb547644f689bf1b3040ce21d27",
+    "request_id": "49bc92b35e1c40bebba29e21680250dc",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 59,
+      "cost_rub": 1.554,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.5612685,
+      "status": "completed",
+      "duration_s": 2.498784209
+    },
+    "duration_s": 2.533399584000108,
+    "ttft_s": 0.5729934169994522
+  }
+]

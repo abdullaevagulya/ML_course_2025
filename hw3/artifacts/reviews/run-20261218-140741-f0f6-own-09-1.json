@@ -1,0 +1,18 @@
+{
+  "case_id": "own-09",
+  "attempt": 1,
+  "config": "baseline",
+  "split": "own",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140741-f0f6/own-09-1.json",
+  "source_sha256": "86d9027b722ef6d6c3a00ee91ffc01d7099861e3196ea41e58df8a7068fc8c26",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Граница включается: ровно 1024 МиБ разрешено для Team, источник указан."
+}

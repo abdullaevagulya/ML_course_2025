@@ -1,0 +1,18 @@
+{
+  "case_id": "own-11",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "own",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140740-a623/own-11-2.json",
+  "source_sha256": "307953ffc3c56a3c7179dc8f457910e92a0b29dc99f55e5e796a85d83429e158",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Не выдумана дата нативного приложения FreeBSD."
+}

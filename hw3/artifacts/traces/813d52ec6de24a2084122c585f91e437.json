@@ -1,0 +1,87 @@
+{
+  "spans": [
+    {
+      "id": "43d468259e97406e",
+      "end": 1797606093351350002,
+      "name": "tool.retry",
+      "start": 1797606093351349293,
+      "status": "ok",
+      "attributes": {
+        "error": "peer closed connection without sending complete message body (incomplete chunked read)",
+        "attempt": 0
+      }
+    },
+    {
+      "id": "a07ea58287aa4f6f",
+      "end": 1797606093560137502,
+      "name": "tool.create_ticket",
+      "start": 1797606093332861627,
+      "status": "ok",
+      "attributes": {
+        "result": {
+          "status": "open",
+          "subject": "Медленная загрузка",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T8bf8129cdb0b",
+          "service_id": "upload",
+          "description": "Загрузка занимает больше времени"
+        },
+        "proposal_id": "f94799c3f3004fcea17e8c5026d1f898",
+        "confirmed_by": "alice",
+        "content_hash": "4d43ab50bbcf1d0eec018d6c69081713638f056b7446cfb5629e063c61b93930"
+      }
+    }
+  ],
+  "config": {
+    "name": "baseline",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 3,
+    "retries": 2,
+    "max_steps": 8,
+    "price_date": "2026-12-18",
+    "temperature": 0.1,
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+    "prompt_version": "support-v2",
+    "max_concurrency": 4,
+    "max_input_chars": 18000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "max_context_chars": 6000,
+    "max_history_chars": 2200,
+    "max_output_tokens": 360,
+    "max_repeated_calls": 2,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2
+  },
+  "context": [],
+  "metrics": {
+    "status": "completed",
+    "ttft_s": null,
+    "retries": 1,
+    "cost_rub": 0.0,
+    "llm_calls": 0,
+    "duration_s": 0.240112916,
+    "tool_calls": 1,
+    "input_tokens": 0,
+    "cost_complete": true,
+    "output_tokens": 0,
+    "embedding_tokens": 0,
+    "embedding_cost_rub": 0.0,
+    "unknown_usage_calls": 0,
+    "embedding_cache_hits": 0
+  },
+  "user_id": "alice",
+  "trace_id": "813d52ec6de24a2084122c585f91e437",
+  "versions": {
+    "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "9770b755084a3f964bb1ae62580aa618afa187ef042971bedebb1e60c4472624",
+    "source": "170195fc32fb94715a062a980399b2dbc05ae0ec4ccebb2122c70d19e219ec84"
+  },
+  "namespace": "test-ddb1a7bb4763452cb6061473419b002a",
+  "retrieved": [],
+  "tenant_id": "aurora",
+  "request_id": "c0ee2c17ebe04580958896a8b8159466"
+}

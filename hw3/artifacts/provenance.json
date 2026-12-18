@@ -1,0 +1,23 @@
+{
+  "base_commit": "bc7cb1af0922c35d6da45e389a0636fc8edb159053c933e06f5449040495b0a2",
+  "runtime_versions": {
+    "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+    "source": "37e0d4851158c33c5b3704057bce48faaf8a6aa55053bf56c7eb789367ba1ee3",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "7584b6a1bebb44f15be8aea4b335dad0f8546771bba12cefd0014423debd74e1"
+  },
+  "final_runs": {
+    "baseline_eval": [
+      "run-20261218-152214-99f5"
+    ],
+    "candidate_eval": [
+      "run-20261218-152214-3fac"
+    ],
+    "baseline_own": [
+      "run-20261218-152352-925e"
+    ],
+    "candidate_own": [
+      "run-20261218-152348-32d7"
+    ]
+  }
+}

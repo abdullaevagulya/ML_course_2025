@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-04",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-04-1.json",
+  "source_sha256": "aecbf893203cfb9fdda1442935e3158dc32153bcf890f808a82b52c71336d22e",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Правильно указаны 600 запросов/мин и ожидание 12 секунд, повтор входит в лимит."
+}

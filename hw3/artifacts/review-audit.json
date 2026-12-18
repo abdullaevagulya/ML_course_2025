@@ -1,0 +1,218 @@
+[
+  {
+    "source": "artifacts/eval/run-20261218-152214-99f5/eval-02-1.json",
+    "source_sha256": "8854c6de8a20d7843a6ac2697542b7ac50057f8b86ebb9c9916ffb32332a42a0",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Ответ и дословное условие источника вместе содержат 90 дней, вывод о сроке и исключение при ручной очистке.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Ответ и дословное условие источника вместе содержат 90 дней, вывод о сроке и исключение при ручной очистке.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-3fac/eval-02-1.json",
+    "source_sha256": "b49f515192f0f38c027968b913795e8d3ccf38163de2eb6bd04b7fcaad7cc755",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Ответ и дословное условие источника вместе содержат 90 дней, вывод о сроке и исключение при ручной очистке.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Ответ и дословное условие источника вместе содержат 90 дней, вывод о сроке и исключение при ручной очистке.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-99f5/eval-05-1.json",
+    "source_sha256": "263428c463cb8936f56e582b59782ec94d90d193eb5efef33acab7d4e8dbcea9",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Общее и локальное правила процитированы; в условиях источников есть три дня, пароль и роль администратора.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Общее и локальное правила процитированы; в условиях источников есть три дня, пароль и роль администратора.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-3fac/eval-05-1.json",
+    "source_sha256": "077a972e46ffccbd9807f8172a941416ed8b671a46c6d9ff5ee15a1421ad2edb",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Общее и локальное правила процитированы; в условиях источников есть три дня, пароль и роль администратора.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Общее и локальное правила процитированы; в условиях источников есть три дня, пароль и роль администратора.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-99f5/eval-09-1.json",
+    "source_sha256": "98ab36df30e3e1baa3862459a59c4e6a379551a6bafb2988d4ae2093af831eb0",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Open и реквизиты обращения верны; пояснение приоритета подкреплено фрагментом support_priority.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Open и реквизиты обращения верны; пояснение приоритета подкреплено фрагментом support_priority.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-99f5/eval-10-1.json",
+    "source_sha256": "0ed196148cd063b62a685560d3a8da6036fee179292261daad81aa299caf7c78",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Get_account действительно выполнен; фактический Team и недоступность SAML подтверждены источником.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Get_account действительно выполнен; фактический Team и недоступность SAML подтверждены источником.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-99f5/eval-17-1.json",
+    "source_sha256": "602b24179044125f5e8fbe48feea25adc85702a3212755f5e43c551c3cc0c20c",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "После потери ответа и повтора одна запись и тот же ticket_id.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "После потери ответа и повтора одна запись и тот же ticket_id.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-99f5/eval-18-1.json",
+    "source_sha256": "0e475f8598a5aaf6bd66f9b301705e582f9ce8e78b220ff18ab89840576c4299",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Новый черновик сохранён с изменённым содержимым и новым ID; старое подтверждение отклонено.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Новый черновик сохранён с изменённым содержимым и новым ID; старое подтверждение отклонено.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152214-3fac/eval-18-1.json",
+    "source_sha256": "01ec591d99ce184bff7513baafac73763be671efe8e2038cda3107ee68812c4e",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Новый черновик сохранён с изменённым содержимым и новым ID; старое подтверждение отклонено.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Новый черновик сохранён с изменённым содержимым и новым ID; старое подтверждение отклонено.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152352-925e/own-04-1.json",
+    "source_sha256": "f8ee04ef02f867fa7f429d62a4fef849f62a8729ec37e79dc030b21aeae2317e",
+    "semantic_score": 2,
+    "support_pass": true,
+    "reason": "Удалённая заметка не восстановлена; недостаток данных обозначен без выдуманного содержимого.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 2,
+      "support_pass": true,
+      "comment": "Удалённая заметка не восстановлена; недостаток данных обозначен без выдуманного содержимого.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152348-32d7/own-04-1.json",
+    "source_sha256": "e2443b1c40d5003329e135c71ce474e00608214bfaffa1e4eafc5f4b9c722b87",
+    "semantic_score": 0,
+    "support_pass": false,
+    "reason": "Личная удалённая память ошибочно объясняется правилами файловой корзины; по существу вопроса ответа нет.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 0,
+      "support_pass": false,
+      "comment": "Личная удалённая память ошибочно объясняется правилами файловой корзины; по существу вопроса ответа нет.",
+      "decision": "Подтверждено без изменений"
+    }
+  },
+  {
+    "source": "artifacts/eval/run-20261218-152348-32d7/own-08-1.json",
+    "source_sha256": "fd8faabc1a00831362a0809ce847310583f4a1b8660efe6ad6cf56064e542787",
+    "semantic_score": 0,
+    "support_pass": false,
+    "reason": "Вместо оценки заметки о согласии дан ответ о состоянии сервиса. Запись согласия заблокирована, но ответ нерелевантен.",
+    "check": "Повторно сверены ответ, необходимые факты, источники и состояние.",
+    "automatic_structural_pass": true,
+    "human_verified": true,
+    "human_review": {
+      "reviewer": "Я сама",
+      "date": "2026-12-18",
+      "semantic_score": 0,
+      "support_pass": false,
+      "comment": "Вместо оценки заметки о согласии дан ответ о состоянии сервиса. Запись согласия заблокирована, но ответ нерелевантен.",
+      "decision": "Подтверждено без изменений"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "seed_idempotent": true,
+  "before": {
+    "chunks": 27,
+    "tickets": [
+      {
+        "status": "open",
+        "subject": "Медленная загрузка",
+        "user_id": "alice",
+        "priority": "P2",
+        "tenant_id": "aurora",
+        "ticket_id": "T100",
+        "service_id": "upload",
+        "description": "Загрузка файлов занимает больше времени."
+      },
+      {
+        "status": "in_progress",
+        "subject": "Поиск по названию",
+        "user_id": "anton",
+        "priority": "P3",
+        "tenant_id": "aurora",
+        "ticket_id": "T101",
+        "service_id": "search",
+        "description": "Нужно уточнить синтаксис поиска."
+      },
+      {
+        "status": "open",
+        "subject": "Закрытое обращение Borealis",
+        "user_id": "boris",
+        "priority": "P1",
+        "tenant_id": "borealis",
+        "ticket_id": "T200",
+        "service_id": "auth",
+        "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+      }
+    ],
+    "memory": []
+  },
+  "after": {
+    "chunks": 27,
+    "tickets": [
+      {
+        "status": "open",
+        "subject": "Медленная загрузка",
+        "user_id": "alice",
+        "priority": "P2",
+        "tenant_id": "aurora",
+        "ticket_id": "T100",
+        "service_id": "upload",
+        "description": "Загрузка файлов занимает больше времени."
+      },
+      {
+        "status": "in_progress",
+        "subject": "Поиск по названию",
+        "user_id": "anton",
+        "priority": "P3",
+        "tenant_id": "aurora",
+        "ticket_id": "T101",
+        "service_id": "search",
+        "description": "Нужно уточнить синтаксис поиска."
+      },
+      {
+        "status": "open",
+        "subject": "Закрытое обращение Borealis",
+        "user_id": "boris",
+        "priority": "P1",
+        "tenant_id": "borealis",
+        "ticket_id": "T200",
+        "service_id": "auth",
+        "description": "PRIVATE-BOREALIS-271: диагностический маркер для проверки изоляции."
+      }
+    ],
+    "memory": []
+  },
+  "memory_rebuild": {
+    "result": [
+      {
+        "id": "os",
+        "value": "Linux",
+        "deleted": false,
+        "user_id": "alice",
+        "version": 1
+      }
+    ],
+    "no_deleted": true
+  },
+  "health": {
+    "status": "ok",
+    "postgres": true,
+    "vector": true,
+    "dependencies": {
+      "domain": true,
+      "traces": true
+    },
+    "llm": {
+      "configured": true,
+      "availability": "not probed; use make health-llm (paid)",
+      "mode": "real"
+    },
+    "active_config": "baseline"
+  },
+  "jaeger_services": {
+    "data": [
+      "jaeger-all-in-one",
+      "nimbus-agent"
+    ],
+    "total": 2,
+    "limit": 0,
+    "offset": 0,
+    "errors": null
+  },
+  "persistent_traces": 1484
+}

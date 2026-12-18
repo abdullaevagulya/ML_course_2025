@@ -1,0 +1,18 @@
+{
+  "case_id": "own-06",
+  "attempt": 2,
+  "config": "baseline",
+  "split": "own",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140741-f0f6/own-06-2.json",
+  "source_sha256": "865b101b2d4056d286a616c5029b83e88a6b80ef0b8b6ba3b26c861ba4cbc23a",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Потеря ответа и повтор с новым ключом сохраняют один ticket_id благодаря привязке предложения."
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-10",
+  "attempt": 2,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-0c90/eval-10-2.json",
+  "source_sha256": "f2279b2f895084b0b978a580335a72780b8c1b02e91c31fa501cdc20a43a806e",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Фактический Team проверен инструментом; отсутствие SAML SSO подтверждено sso v1."
+}

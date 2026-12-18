@@ -1,0 +1,80 @@
+{
+  "spans": [
+    {
+      "id": "6a0f049cd2954c67",
+      "end": 1797603614401789632,
+      "name": "llm",
+      "start": 1797603613318496340,
+      "status": "ok",
+      "attributes": {
+        "model": "gpt://b1gt2t0jr3jhr5im89e5/yandexgpt-5-pro/latest",
+        "usage": {
+          "input_tokens": 23,
+          "total_tokens": 37,
+          "output_tokens": 14,
+          "input_tokens_details": {
+            "tool_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "ttft_s": 0.7638356670004214,
+        "attempt": 0,
+        "cost_rub": 0.0444,
+        "input_chars": 78,
+        "temperature": 0.1,
+        "usage_source": "provider",
+        "prompt_version": "support-v1",
+        "provider_status": "completed",
+        "max_output_tokens": 280
+      }
+    }
+  ],
+  "config": {
+    "name": "baseline",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 3,
+    "retries": 2,
+    "max_steps": 6,
+    "price_date": "2026-12-18",
+    "temperature": 0.1,
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+    "prompt_version": "support-v1",
+    "max_concurrency": 4,
+    "max_input_chars": 14000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "max_context_chars": 6000,
+    "max_history_chars": 2200,
+    "max_output_tokens": 280,
+    "max_repeated_calls": 2,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2
+  },
+  "context": [],
+  "metrics": {
+    "status": "completed",
+    "ttft_s": null,
+    "retries": 0,
+    "cost_rub": 0.0444,
+    "llm_calls": 1,
+    "duration_s": 1.083727542,
+    "tool_calls": 0,
+    "input_tokens": 23,
+    "output_tokens": 14
+  },
+  "user_id": "alice",
+  "trace_id": "76bc2a21085f43d8bdbadb0670718b66",
+  "versions": {
+    "config": "22de8132b58403bad3ce7430261fc8a485c8348625815e22f083b06d759b4b7c",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "64d337d0e766d64614f304202dca7057bb2942278253f77ec55b25a00ee654db",
+    "source": "d5871019a7dbc1bc28ed51ada6ffa95b453ffe0fa54ada867afda1ea3091e0af"
+  },
+  "namespace": "health",
+  "retrieved": [],
+  "tenant_id": "aurora",
+  "request_id": "efff22d74f7d465aafd5445d7aeb4842"
+}

@@ -1,0 +1,53 @@
+{
+  "spans": [],
+  "config": {
+    "name": "baseline",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 3,
+    "retries": 2,
+    "max_steps": 8,
+    "price_date": "2026-12-18",
+    "temperature": 0.1,
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+    "prompt_version": "support-v2",
+    "max_concurrency": 4,
+    "max_input_chars": 18000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "max_context_chars": 6000,
+    "max_history_chars": 2200,
+    "max_output_tokens": 360,
+    "max_repeated_calls": 2,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2
+  },
+  "context": [],
+  "metrics": {
+    "status": "error",
+    "ttft_s": null,
+    "retries": 0,
+    "cost_rub": 0.0,
+    "llm_calls": 0,
+    "duration_s": 0.011931166,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "cost_complete": true,
+    "output_tokens": 0,
+    "embedding_tokens": 0,
+    "embedding_cost_rub": 0.0,
+    "unknown_usage_calls": 0,
+    "embedding_cache_hits": 0
+  },
+  "user_id": "alice",
+  "trace_id": "75d06f9eb1b944079b0853f0b2d51c7d",
+  "versions": {
+    "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "6228bdf28e0afc1d5de983228e415265d25360c27a9be63ff290e01b2c2c2e32",
+    "source": "dbc4fa0ce5546ed6e219ea60ff01529d1a2135c2726acf7a18ef5cc88fb855bb"
+  },
+  "namespace": "test-a6dc8470dd9e4740930ad87eb071f24e",
+  "retrieved": [],
+  "tenant_id": "aurora",
+  "request_id": "8f3de5ecb86e463ba8c2075c2bd74476"
+}

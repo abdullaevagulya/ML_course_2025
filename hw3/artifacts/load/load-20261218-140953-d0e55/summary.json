@@ -1,0 +1,29 @@
+{
+  "config": "baseline",
+  "versions": {
+    "config": "22de8132b58403bad3ce7430261fc8a485c8348625815e22f083b06d759b4b7c",
+    "source": "d5871019a7dbc1bc28ed51ada6ffa95b453ffe0fa54ada867afda1ea3091e0af",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "64d337d0e766d64614f304202dca7057bb2942278253f77ec55b25a00ee654db"
+  },
+  "concurrency": 4,
+  "requests": 30,
+  "success": 30,
+  "errors": 0,
+  "ttft_p50": 0.6627105419997861,
+  "ttft_p95": 1.6037378470504329,
+  "duration_p50": 1.8750561265001124,
+  "duration_p95": 2.7545532350000026,
+  "elapsed_s": 13.41128742300043,
+  "throughput_rps": 2.2369217103310928,
+  "successful_rps": 2.2369217103310928,
+  "cost_rub": 64.542,
+  "mix": [
+    "Сколько версий файла хранит Team?",
+    "Нужен ли root для NimbusDesk на Linux?",
+    "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  ],
+  "warmup_count": 3,
+  "p95_warning": "n=30, high sampling uncertainty",
+  "metrics_boundaries": "client POST start through terminal SSE; TTFT only nonempty text; null for no text"
+}

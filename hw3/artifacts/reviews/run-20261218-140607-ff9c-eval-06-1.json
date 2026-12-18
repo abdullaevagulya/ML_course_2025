@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-06",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-06-1.json",
+  "source_sha256": "91c6e0c3a419e370b64c281dc2f9bbc955616fe3b44d0c559f7578ad65a71370",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Веб-интерфейс/curl и отсутствие необходимости root/отключения TLS соответствуют источнику."
+}

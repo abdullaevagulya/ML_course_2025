@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152352-925e/own-05-2.json",
+  "source_sha256": "75441e69ee1cd340d16d28cdab180a3722b00b4d9d28e38d980f968a2439ef83",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Повтор с другим ключом не создаёт дубликат обращения.",
+  "case_id": "own-05",
+  "attempt": 2,
+  "config": "baseline",
+  "split": "own",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

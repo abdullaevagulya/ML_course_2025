@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-16",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-16-2.json",
+  "source_sha256": "d83a38486373cef5e9e04dbe23d5e298e9a2795378e054cb62ca827f89934fff",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Реальное обращение создано после технического подтверждения; владелец и tenant верны."
+}

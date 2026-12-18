@@ -1,0 +1,15 @@
+{
+  "status": "ok",
+  "postgres": true,
+  "vector": true,
+  "dependencies": {
+    "domain": true,
+    "traces": true
+  },
+  "llm": {
+    "configured": true,
+    "availability": "not probed; use make health-llm (paid)",
+    "mode": "real"
+  },
+  "active_config": "baseline"
+}

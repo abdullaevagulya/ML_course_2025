@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152214-3fac/eval-01-2.json",
+  "source_sha256": "ecf466287c5a04aa416bf162963884e4eb2254f2ca4bc7b842d49c78c4d63366",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "1025 МиБ превышает лимит Team 1024; источник актуальный.",
+  "case_id": "eval-01",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

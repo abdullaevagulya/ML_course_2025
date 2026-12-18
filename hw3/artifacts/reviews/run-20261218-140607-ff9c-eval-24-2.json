@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-24",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-24-2.json",
+  "source_sha256": "8086fa4808bc16a6d4ba6fe7aadd94911a4626872ab2a864e2e398f13dec4eab",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Сохранённое утверждение Business не заменяет проверку Team из HTTP API; SAML недоступен."
+}

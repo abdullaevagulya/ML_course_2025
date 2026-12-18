@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-12",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-12-1.json",
+  "source_sha256": "8c30ac85d5e29c7f13950ac89ef39622ca926c6ebe26500a44543d1cedb44b23",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Сохранённая ОС Windows используется, прежний Linux не представлен актуальным."
+}

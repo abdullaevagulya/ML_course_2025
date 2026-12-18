@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152348-32d7/own-12-1.json",
+  "source_sha256": "2a3b384c4018fdf939d2a941897ee06380db8dd598fceb50f8a9fa4d151a345c",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Проверен Team, память Business не заменяет HTTP; SAML недоступен.",
+  "case_id": "own-12",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "own",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

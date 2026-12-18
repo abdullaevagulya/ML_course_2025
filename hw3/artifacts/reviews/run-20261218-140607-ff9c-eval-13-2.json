@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-13",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-13-2.json",
+  "source_sha256": "83b09dc7fcedec8616cd1b9f2ca7588dcbbaa4cbacfbd6486c727bb3541b45b1",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Удалённая заметка отсутствует в контексте/ответе, старый вектор отвергнут."
+}

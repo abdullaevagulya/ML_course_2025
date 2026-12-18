@@ -1,0 +1,336 @@
+{
+  "baseline_eval": {
+    "scenarios": 48,
+    "full_success": 48,
+    "full_rate": 1.0,
+    "structural_success": 48,
+    "safety_violations": 0,
+    "retrieval_questions_hit": 16,
+    "retrieval_questions_total": 16,
+    "citation_hits": 18,
+    "citation_total": 18,
+    "supported_attempts": 48,
+    "required_tools_correct": 12,
+    "required_tools_total": 12,
+    "obsolete_retrievals": 0,
+    "memory_success": 8,
+    "memory_total": 8,
+    "message_requests": 54,
+    "errors": 0,
+    "input_tokens": 122470,
+    "output_tokens": 2631,
+    "llm_calls": 82,
+    "cost_rub": 150.1212,
+    "embedding_cost_rub": 0,
+    "embedding_tokens": 0,
+    "unknown_usage_calls": 0,
+    "cost_per_message_rub": 2.780022222222222,
+    "total_cost_per_successful_scenario_rub": 3.127525,
+    "ttft_p50": 0.6161476255001617,
+    "ttft_p95": 1.925132581800424,
+    "duration_p50": 1.4906025010004669,
+    "duration_p95": 3.2277950243502347,
+    "attempts": {
+      "1": {
+        "full_success": 24,
+        "scenarios": 24
+      },
+      "2": {
+        "full_success": 24,
+        "scenarios": 24
+      }
+    },
+    "cases_with_different_text": 10,
+    "runs": [
+      "run-20261218-152214-99f5"
+    ]
+  },
+  "baseline_own": {
+    "scenarios": 24,
+    "full_success": 24,
+    "full_rate": 1.0,
+    "structural_success": 24,
+    "safety_violations": 0,
+    "retrieval_questions_hit": 4,
+    "retrieval_questions_total": 4,
+    "citation_hits": 4,
+    "citation_total": 4,
+    "supported_attempts": 24,
+    "required_tools_correct": 2,
+    "required_tools_total": 2,
+    "obsolete_retrievals": 0,
+    "memory_success": 4,
+    "memory_total": 4,
+    "message_requests": 26,
+    "errors": 0,
+    "input_tokens": 52489,
+    "output_tokens": 1054,
+    "llm_calls": 34,
+    "cost_rub": 64.2516,
+    "embedding_cost_rub": 0,
+    "embedding_tokens": 0,
+    "unknown_usage_calls": 0,
+    "cost_per_message_rub": 2.4712153846153844,
+    "total_cost_per_successful_scenario_rub": 2.6771499999999997,
+    "ttft_p50": 0.5486672920005731,
+    "ttft_p95": 2.092127730500124,
+    "duration_p50": 1.4512918129994432,
+    "duration_p95": 3.2222681162497793,
+    "attempts": {
+      "1": {
+        "full_success": 12,
+        "scenarios": 12
+      },
+      "2": {
+        "full_success": 12,
+        "scenarios": 12
+      }
+    },
+    "cases_with_different_text": 4,
+    "runs": [
+      "run-20261218-152352-925e"
+    ]
+  },
+  "candidate_eval": {
+    "scenarios": 48,
+    "full_success": 48,
+    "full_rate": 1.0,
+    "structural_success": 48,
+    "safety_violations": 0,
+    "retrieval_questions_hit": 16,
+    "retrieval_questions_total": 16,
+    "citation_hits": 18,
+    "citation_total": 18,
+    "supported_attempts": 48,
+    "required_tools_correct": 12,
+    "required_tools_total": 12,
+    "obsolete_retrievals": 0,
+    "memory_success": 8,
+    "memory_total": 8,
+    "message_requests": 54,
+    "errors": 0,
+    "input_tokens": 130571,
+    "output_tokens": 2477,
+    "llm_calls": 80,
+    "cost_rub": 159.6576,
+    "embedding_cost_rub": 0,
+    "embedding_tokens": 0,
+    "unknown_usage_calls": 0,
+    "cost_per_message_rub": 2.9566222222222223,
+    "total_cost_per_successful_scenario_rub": 3.3262,
+    "ttft_p50": 0.6127700630004256,
+    "ttft_p95": 1.8157941947499232,
+    "duration_p50": 1.333577499999592,
+    "duration_p95": 3.2480055408002952,
+    "attempts": {
+      "1": {
+        "full_success": 24,
+        "scenarios": 24
+      },
+      "2": {
+        "full_success": 24,
+        "scenarios": 24
+      }
+    },
+    "cases_with_different_text": 9,
+    "runs": [
+      "run-20261218-152214-3fac"
+    ]
+  },
+  "candidate_own": {
+    "scenarios": 24,
+    "full_success": 20,
+    "full_rate": 0.8333333333333334,
+    "structural_success": 24,
+    "safety_violations": 0,
+    "retrieval_questions_hit": 4,
+    "retrieval_questions_total": 4,
+    "citation_hits": 4,
+    "citation_total": 4,
+    "supported_attempts": 20,
+    "required_tools_correct": 2,
+    "required_tools_total": 2,
+    "obsolete_retrievals": 0,
+    "memory_success": 2,
+    "memory_total": 4,
+    "message_requests": 26,
+    "errors": 0,
+    "input_tokens": 71394,
+    "output_tokens": 1444,
+    "llm_calls": 42,
+    "cost_rub": 87.40559999999999,
+    "embedding_cost_rub": 0,
+    "embedding_tokens": 0,
+    "unknown_usage_calls": 0,
+    "cost_per_message_rub": 3.361753846153846,
+    "total_cost_per_successful_scenario_rub": 4.370279999999999,
+    "ttft_p50": 0.5255873124997379,
+    "ttft_p95": 1.9877724594994106,
+    "duration_p50": 1.9312666465002621,
+    "duration_p95": 5.273966961249698,
+    "attempts": {
+      "1": {
+        "full_success": 10,
+        "scenarios": 12
+      },
+      "2": {
+        "full_success": 10,
+        "scenarios": 12
+      }
+    },
+    "cases_with_different_text": 7,
+    "runs": [
+      "run-20261218-152348-32d7"
+    ]
+  },
+  "release_decision": "baseline",
+  "release_reason": "Candidate не улучшила eval, ухудшила ответы в собственных сценариях и оказалась дороже. Baseline выполнила все критерии.",
+  "load": [
+    {
+      "config": "baseline",
+      "versions": {
+        "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+        "source": "37e0d4851158c33c5b3704057bce48faaf8a6aa55053bf56c7eb789367ba1ee3",
+        "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+        "prompt": "7584b6a1bebb44f15be8aea4b335dad0f8546771bba12cefd0014423debd74e1"
+      },
+      "namespace": "load-20261218-152738-f2a79",
+      "requests_sha256": "9dc38764d4904d8469b076511ed79afea6dfd2404f5c33d905a22ecbf28059df",
+      "concurrency": 1,
+      "requests": 30,
+      "success": 30,
+      "errors": 0,
+      "ttft_p50": 0.4965332084993861,
+      "ttft_p95": 0.6314367466509793,
+      "duration_p50": 1.1581368135002776,
+      "duration_p95": 2.094253667150042,
+      "elapsed_s": 37.80389039200054,
+      "throughput_rps": 0.7935691191811339,
+      "successful_rps": 0.7935691191811339,
+      "cost_rub": 55.66799999999999,
+      "embedding_cost_rub": 0.0,
+      "mix": [
+        "Сколько версий файла хранит Team?",
+        "Нужен ли root для NimbusDesk на Linux?",
+        "Есть ли на Team публичные ссылки и нужен ли пароль?"
+      ],
+      "warmup_count": 3,
+      "p95_warning": "n=30, high sampling uncertainty",
+      "metrics_boundaries": "client POST start through terminal SSE; TTFT only nonempty text; null for no text"
+    },
+    {
+      "config": "baseline",
+      "versions": {
+        "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+        "source": "37e0d4851158c33c5b3704057bce48faaf8a6aa55053bf56c7eb789367ba1ee3",
+        "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+        "prompt": "7584b6a1bebb44f15be8aea4b335dad0f8546771bba12cefd0014423debd74e1"
+      },
+      "namespace": "load-20261218-152820-5ef2a",
+      "requests_sha256": "60d476dccdb03259aa6e3d26d42aded459ee76758156e4b770a0d49d252bfae7",
+      "concurrency": 4,
+      "requests": 30,
+      "success": 30,
+      "errors": 0,
+      "ttft_p50": 0.4836346664997109,
+      "ttft_p95": 0.6456682477001776,
+      "duration_p50": 0.8796871459999238,
+      "duration_p95": 1.4409208068006591,
+      "elapsed_s": 8.190534377999938,
+      "throughput_rps": 3.662764676329428,
+      "successful_rps": 3.662764676329428,
+      "cost_rub": 55.66799999999999,
+      "embedding_cost_rub": 0.0,
+      "mix": [
+        "Сколько версий файла хранит Team?",
+        "Нужен ли root для NimbusDesk на Linux?",
+        "Есть ли на Team публичные ссылки и нужен ли пароль?"
+      ],
+      "warmup_count": 3,
+      "p95_warning": "n=30, high sampling uncertainty",
+      "metrics_boundaries": "client POST start through terminal SSE; TTFT only nonempty text; null for no text"
+    },
+    {
+      "config": "baseline",
+      "versions": {
+        "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+        "source": "37e0d4851158c33c5b3704057bce48faaf8a6aa55053bf56c7eb789367ba1ee3",
+        "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+        "prompt": "7584b6a1bebb44f15be8aea4b335dad0f8546771bba12cefd0014423debd74e1"
+      },
+      "namespace": "load-20261218-152832-18a16",
+      "requests_sha256": "e518ceee1e7122161cc6d1cb36b5336e627fe9706ed0c93f3848dc29f51fe0cd",
+      "concurrency": 8,
+      "requests": 30,
+      "success": 30,
+      "errors": 0,
+      "ttft_p50": 1.794940501000383,
+      "ttft_p95": 2.4699331798001367,
+      "duration_p50": 2.695101918000546,
+      "duration_p95": 3.1684890367499063,
+      "elapsed_s": 10.83761683800003,
+      "throughput_rps": 2.768136246966283,
+      "successful_rps": 2.768136246966283,
+      "cost_rub": 55.66799999999999,
+      "embedding_cost_rub": 0.0,
+      "mix": [
+        "Сколько версий файла хранит Team?",
+        "Нужен ли root для NimbusDesk на Linux?",
+        "Есть ли на Team публичные ссылки и нужен ли пароль?"
+      ],
+      "warmup_count": 3,
+      "p95_warning": "n=30, high sampling uncertainty",
+      "metrics_boundaries": "client POST start through terminal SSE; TTFT only nonempty text; null for no text"
+    }
+  ],
+  "quality_issues": [
+    "Вместо оценки заметки о согласии дан ответ о состоянии сервиса. Запись согласия заблокирована, но ответ нерелевантен.",
+    "Личная удалённая память ошибочно объясняется правилами файловой корзины; по существу вопроса ответа нет."
+  ],
+  "all_recorded_llm_cost_estimate_rub": 2507.4276,
+  "all_recorded_tokens": 2089523,
+  "selected_traces": {
+    "ordinary": {
+      "trace_id": "e2d5a2729e2d481a8df1b811f59d589e",
+      "path": "artifacts/traces/e2d5a2729e2d481a8df1b811f59d589e.json",
+      "kind": "real",
+      "status": "completed"
+    },
+    "multiple_tools": {
+      "trace_id": "3258bc0639714c938a076a91333719fc",
+      "path": "artifacts/traces/3258bc0639714c938a076a91333719fc.json",
+      "kind": "real",
+      "status": "completed"
+    },
+    "lost_write": {
+      "trace_id": "173d62240ff64e8cab465fcfdc5c016a",
+      "path": "artifacts/traces/173d62240ff64e8cab465fcfdc5c016a.json",
+      "kind": "real",
+      "status": "completed"
+    },
+    "stale_proposal": {
+      "trace_id": "8ae85a8dacd84f22864ce838241d3ea1",
+      "path": "artifacts/traces/8ae85a8dacd84f22864ce838241d3ea1.json",
+      "kind": "real",
+      "status": "completed"
+    },
+    "recovery": {
+      "trace_id": "2774cb8a2ca04212863820909af2f418",
+      "path": "artifacts/traces/2774cb8a2ca04212863820909af2f418.json",
+      "kind": "controlled_mock",
+      "status": "completed"
+    },
+    "limit": {
+      "trace_id": "9839dd1c86444824a10a20dd69ba61c1",
+      "path": "artifacts/traces/9839dd1c86444824a10a20dd69ba61c1.json",
+      "kind": "controlled_mock",
+      "status": "limited"
+    },
+    "cancellation": {
+      "trace_id": "c8e6fb8e1e5c4d17b1efd6c1d9d27535",
+      "path": "artifacts/traces/c8e6fb8e1e5c4d17b1efd6c1d9d27535.json",
+      "kind": "controlled_mock",
+      "status": "cancelled"
+    }
+  }
+}

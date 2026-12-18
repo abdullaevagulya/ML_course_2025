@@ -1,0 +1,2162 @@
+[
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "cc875b66f14446b296710a81b8f1ce22",
+          "trace_id": "7f8cadb06a7a488fb54801355aa239d1",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "cc875b66f14446b296710a81b8f1ce22",
+          "trace_id": "7f8cadb06a7a488fb54801355aa239d1",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.716033444,
+            "status": "completed",
+            "duration_s": 0.956030111
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "7f8cadb06a7a488fb54801355aa239d1",
+    "request_id": "cc875b66f14446b296710a81b8f1ce22",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.716033444,
+      "status": "completed",
+      "duration_s": 0.956030111
+    },
+    "duration_s": 1.0501842080002461,
+    "ttft_s": 0.7313810409996222,
+    "index": 0,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "84940777944a4af7a0e1571eb0c75932",
+          "trace_id": "1431fe1665374c959e4b6313cca5301f",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "84940777944a4af7a0e1571eb0c75932",
+          "trace_id": "1431fe1665374c959e4b6313cca5301f",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.360843945,
+            "status": "completed",
+            "duration_s": 1.71532757
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "1431fe1665374c959e4b6313cca5301f",
+    "request_id": "84940777944a4af7a0e1571eb0c75932",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.360843945,
+      "status": "completed",
+      "duration_s": 1.71532757
+    },
+    "duration_s": 1.8527660839999953,
+    "ttft_s": 1.473486709000099,
+    "index": 1,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "524a0efd54654fe29eca8b6048fa1332",
+          "trace_id": "9e2d63cb525f43ea9b8be5d78e03cc26",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "524a0efd54654fe29eca8b6048fa1332",
+          "trace_id": "9e2d63cb525f43ea9b8be5d78e03cc26",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.523446986,
+            "status": "completed",
+            "duration_s": 1.832197028
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "9e2d63cb525f43ea9b8be5d78e03cc26",
+    "request_id": "524a0efd54654fe29eca8b6048fa1332",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.523446986,
+      "status": "completed",
+      "duration_s": 1.832197028
+    },
+    "duration_s": 1.9332730839996657,
+    "ttft_s": 0.6025437500002226,
+    "index": 2,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "fbc9753d791840f9804647b9eb21843f",
+          "trace_id": "f43729907625483781d18ff9c4731967",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "fbc9753d791840f9804647b9eb21843f",
+          "trace_id": "f43729907625483781d18ff9c4731967",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.614959944,
+            "status": "completed",
+            "duration_s": 0.858468111
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "f43729907625483781d18ff9c4731967",
+    "request_id": "fbc9753d791840f9804647b9eb21843f",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.614959944,
+      "status": "completed",
+      "duration_s": 0.858468111
+    },
+    "duration_s": 1.0493165000007139,
+    "ttft_s": 0.7603888330004338,
+    "index": 3,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "9087d7bd1ff74300b5b402b257aa4afd",
+          "trace_id": "1b528298f310488d97ca53d502c470b3",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": ". [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "9087d7bd1ff74300b5b402b257aa4afd",
+          "trace_id": "1b528298f310488d97ca53d502c470b3",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.353512126,
+            "status": "completed",
+            "duration_s": 1.799659376
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "1b528298f310488d97ca53d502c470b3",
+    "request_id": "9087d7bd1ff74300b5b402b257aa4afd",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.353512126,
+      "status": "completed",
+      "duration_s": 1.799659376
+    },
+    "duration_s": 1.8751899600001707,
+    "ttft_s": 1.374191584000073,
+    "index": 4,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "985d97f503224e75b588f4ec4a4d9d59",
+          "trace_id": "4c4b6a89bbe844bb9347aa8f77f75f78",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифе Team максимальный срок публичной ссылки — 7 дней, и для такой ссылки обязателен пароль. Однако организация Aurora запретила публичные ссылки внутренним прави"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "лом, хотя тариф технически поддерживает их. Обмен файлами разрешён через внутренний"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " доступ. Вопрос об исключении рассматривает администратор Aurora."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "985d97f503224e75b588f4ec4a4d9d59",
+          "trace_id": "4c4b6a89bbe844bb9347aa8f77f75f78",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 52,
+            "cost_rub": 1.5456,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.436972959,
+            "status": "completed",
+            "duration_s": 1.793072126
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифе Team максимальный срок публичной ссылки — 7 дней, и для такой ссылки обязателен пароль. Однако организация Aurora запретила публичные ссылки внутренним правилом, хотя тариф технически поддерживает их. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora.",
+    "status": "completed",
+    "trace_id": "4c4b6a89bbe844bb9347aa8f77f75f78",
+    "request_id": "985d97f503224e75b588f4ec4a4d9d59",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 52,
+      "cost_rub": 1.5456,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.436972959,
+      "status": "completed",
+      "duration_s": 1.793072126
+    },
+    "duration_s": 1.8749222930000542,
+    "ttft_s": 0.49388933400041424,
+    "index": 5,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "346850233df04e2099eff2ecd67e2987",
+          "trace_id": "70440b34adc74e91b35fa522299326e3",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "346850233df04e2099eff2ecd67e2987",
+          "trace_id": "70440b34adc74e91b35fa522299326e3",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.658646209,
+            "status": "completed",
+            "duration_s": 0.823861876
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "70440b34adc74e91b35fa522299326e3",
+    "request_id": "346850233df04e2099eff2ecd67e2987",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.658646209,
+      "status": "completed",
+      "duration_s": 0.823861876
+    },
+    "duration_s": 0.8597431669995785,
+    "ttft_s": 0.6712232079999012,
+    "index": 6,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "130f86706cc949ecaeea662dbbdb4bb9",
+          "trace_id": "a2b99b8ac25a484ba1ef3c6853cb3ee1",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux."
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " [linux_"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "130f86706cc949ecaeea662dbbdb4bb9",
+          "trace_id": "a2b99b8ac25a484ba1ef3c6853cb3ee1",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.261115168,
+            "status": "completed",
+            "duration_s": 2.334868085
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "a2b99b8ac25a484ba1ef3c6853cb3ee1",
+    "request_id": "130f86706cc949ecaeea662dbbdb4bb9",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.261115168,
+      "status": "completed",
+      "duration_s": 2.334868085
+    },
+    "duration_s": 2.376647125999625,
+    "ttft_s": 1.2738238339998134,
+    "index": 7,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "986d99daecf245c9a7356472c0c82867",
+          "trace_id": "d50cd6091e044ff29838709de4ad275c",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " внутренним правилом"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " [aurora_rules v1]. Обмен файлами разрешён через внутренний"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " доступ. Вопрос об исключении"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "986d99daecf245c9a7356472c0c82867",
+          "trace_id": "d50cd6091e044ff29838709de4ad275c",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.446278875,
+            "status": "completed",
+            "duration_s": 3.027097002
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "d50cd6091e044ff29838709de4ad275c",
+    "request_id": "986d99daecf245c9a7356472c0c82867",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.446278875,
+      "status": "completed",
+      "duration_s": 3.027097002
+    },
+    "duration_s": 3.0627384589997746,
+    "ttft_s": 0.46024300000044605,
+    "index": 8,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "1964d3f035be477491be152dfe5e6d91",
+          "trace_id": "c95ccbd3dc9b4a198c639271a96d6914",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "1964d3f035be477491be152dfe5e6d91",
+          "trace_id": "c95ccbd3dc9b4a198c639271a96d6914",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.69798625,
+            "status": "completed",
+            "duration_s": 1.474113334
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "c95ccbd3dc9b4a198c639271a96d6914",
+    "request_id": "1964d3f035be477491be152dfe5e6d91",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.69798625,
+      "status": "completed",
+      "duration_s": 1.474113334
+    },
+    "duration_s": 1.5191278749998673,
+    "ttft_s": 0.7209079169997494,
+    "index": 9,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "e21fc9f12d2841d89fa00d3c4f42e85d",
+          "trace_id": "bbe5e7142e124cf48c41b54c5714daf4",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "e21fc9f12d2841d89fa00d3c4f42e85d",
+          "trace_id": "bbe5e7142e124cf48c41b54c5714daf4",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 2.214756126,
+            "status": "completed",
+            "duration_s": 2.701566334
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "bbe5e7142e124cf48c41b54c5714daf4",
+    "request_id": "e21fc9f12d2841d89fa00d3c4f42e85d",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 2.214756126,
+      "status": "completed",
+      "duration_s": 2.701566334
+    },
+    "duration_s": 2.8496553349996248,
+    "ttft_s": 2.2763098349996653,
+    "index": 10,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "db838cdca25a45fe80ed942104151bc7",
+          "trace_id": "0836b35dc26c406c9e5d3cd0d31b0ac4",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом. Обмен файлами разрешён через внутренний доступ."
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и создавать её может только администратор организации ["
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "document_id public_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "db838cdca25a45fe80ed942104151bc7",
+          "trace_id": "0836b35dc26c406c9e5d3cd0d31b0ac4",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 59,
+            "cost_rub": 1.554,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.398486375,
+            "status": "completed",
+            "duration_s": 1.405727042
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и создавать её может только администратор организации [document_id public_links v2].",
+    "status": "completed",
+    "trace_id": "0836b35dc26c406c9e5d3cd0d31b0ac4",
+    "request_id": "db838cdca25a45fe80ed942104151bc7",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 59,
+      "cost_rub": 1.554,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.398486375,
+      "status": "completed",
+      "duration_s": 1.405727042
+    },
+    "duration_s": 1.465590792000512,
+    "ttft_s": 0.40973429100085923,
+    "index": 11,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "86b7ec1d3b7f437993e53366507c32f2",
+          "trace_id": "f778913bed334a5bbbb0e592a0051b39",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "86b7ec1d3b7f437993e53366507c32f2",
+          "trace_id": "f778913bed334a5bbbb0e592a0051b39",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.59396325,
+            "status": "completed",
+            "duration_s": 0.714487042
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "f778913bed334a5bbbb0e592a0051b39",
+    "request_id": "86b7ec1d3b7f437993e53366507c32f2",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.59396325,
+      "status": "completed",
+      "duration_s": 0.714487042
+    },
+    "duration_s": 0.7587677500005157,
+    "ttft_s": 0.6053125420003198,
+    "index": 12,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "cd289df208d4400e86245883539c8b84",
+          "trace_id": "eb1b366be46b4e0e9fdd097f21898919",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "cd289df208d4400e86245883539c8b84",
+          "trace_id": "eb1b366be46b4e0e9fdd097f21898919",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.263504917,
+            "status": "completed",
+            "duration_s": 1.639300334
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "eb1b366be46b4e0e9fdd097f21898919",
+    "request_id": "cd289df208d4400e86245883539c8b84",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.263504917,
+      "status": "completed",
+      "duration_s": 1.639300334
+    },
+    "duration_s": 1.6720696679994944,
+    "ttft_s": 1.2766555839998546,
+    "index": 13,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "bf81972e3c844e40a720cf7aa9878ad4",
+          "trace_id": "84f0bb03a58448c18f23837e0e6e25da",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aur"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "ora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "bf81972e3c844e40a720cf7aa9878ad4",
+          "trace_id": "84f0bb03a58448c18f23837e0e6e25da",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.616636375,
+            "status": "completed",
+            "duration_s": 2.131688168
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "84f0bb03a58448c18f23837e0e6e25da",
+    "request_id": "bf81972e3c844e40a720cf7aa9878ad4",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.616636375,
+      "status": "completed",
+      "duration_s": 2.131688168
+    },
+    "duration_s": 2.165840167999704,
+    "ttft_s": 0.6291472089997114,
+    "index": 14,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "d41524cf3a4e4564b84ae60d2838b11a",
+          "trace_id": "49d29546320d47c592b3d922c2a76e93",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "d41524cf3a4e4564b84ae60d2838b11a",
+          "trace_id": "49d29546320d47c592b3d922c2a76e93",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.496825292,
+            "status": "completed",
+            "duration_s": 0.867182834
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "49d29546320d47c592b3d922c2a76e93",
+    "request_id": "d41524cf3a4e4564b84ae60d2838b11a",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.496825292,
+      "status": "completed",
+      "duration_s": 0.867182834
+    },
+    "duration_s": 1.0169677920002869,
+    "ttft_s": 0.5959673759998623,
+    "index": 15,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "8f03b613ef824603948b16316cd1bd29",
+          "trace_id": "846f1d19dded4dd7bbdd058f443a4308",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux. [linux_client v"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "8f03b613ef824603948b16316cd1bd29",
+          "trace_id": "846f1d19dded4dd7bbdd058f443a4308",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.401414501,
+            "status": "completed",
+            "duration_s": 1.956162918
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "846f1d19dded4dd7bbdd058f443a4308",
+    "request_id": "8f03b613ef824603948b16316cd1bd29",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.401414501,
+      "status": "completed",
+      "duration_s": 1.956162918
+    },
+    "duration_s": 2.04444604299988,
+    "ttft_s": 1.4654862929992305,
+    "index": 16,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "91ebb97eacbc497590b1994160024a94",
+          "trace_id": "528250410511496694d7cf1456e04c56",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " максимальный срок её действия составляет 7 дней [public_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "91ebb97eacbc497590b1994160024a94",
+          "trace_id": "528250410511496694d7cf1456e04c56",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.654764042,
+            "status": "completed",
+            "duration_s": 1.896169167
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "528250410511496694d7cf1456e04c56",
+    "request_id": "91ebb97eacbc497590b1994160024a94",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.654764042,
+      "status": "completed",
+      "duration_s": 1.896169167
+    },
+    "duration_s": 1.9324152090002826,
+    "ttft_s": 0.6665379169999142,
+    "index": 17,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "c258b566f85e490db8a81ff2543258ce",
+          "trace_id": "c3e6c6407c4347bbb1b01b93759472b6",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "c258b566f85e490db8a81ff2543258ce",
+          "trace_id": "c3e6c6407c4347bbb1b01b93759472b6",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.459898667,
+            "status": "completed",
+            "duration_s": 0.699676834
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "c3e6c6407c4347bbb1b01b93759472b6",
+    "request_id": "c258b566f85e490db8a81ff2543258ce",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.459898667,
+      "status": "completed",
+      "duration_s": 0.699676834
+    },
+    "duration_s": 0.7344979170002262,
+    "ttft_s": 0.47111183299966797,
+    "index": 18,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "8f1b955809a24f689041e14a3904256e",
+          "trace_id": "cbe0531337ff48588350eb3faa4fa9eb",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " Linux. [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "8f1b955809a24f689041e14a3904256e",
+          "trace_id": "cbe0531337ff48588350eb3faa4fa9eb",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.18776025,
+            "status": "completed",
+            "duration_s": 1.873537542
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "cbe0531337ff48588350eb3faa4fa9eb",
+    "request_id": "8f1b955809a24f689041e14a3904256e",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.18776025,
+      "status": "completed",
+      "duration_s": 1.873537542
+    },
+    "duration_s": 1.9116007499997067,
+    "ttft_s": 1.200407708000057,
+    "index": 19,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "73dbc949baba478ba43209cd1bc02b31",
+          "trace_id": "d481e3012b3a4b8f8f4403dd04c1d510",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль,"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " и максимальный срок её действия составляет 7 дней [public_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "73dbc949baba478ba43209cd1bc02b31",
+          "trace_id": "d481e3012b3a4b8f8f4403dd04c1d510",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.461978542,
+            "status": "completed",
+            "duration_s": 1.610807876
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "d481e3012b3a4b8f8f4403dd04c1d510",
+    "request_id": "73dbc949baba478ba43209cd1bc02b31",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.461978542,
+      "status": "completed",
+      "duration_s": 1.610807876
+    },
+    "duration_s": 1.7008105430004434,
+    "ttft_s": 0.47387258400067367,
+    "index": 20,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "ed99912cd00d42b28a2270a3a419b1f9",
+          "trace_id": "c9b351523b924c1fadcaaf5d51fbb441",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "ed99912cd00d42b28a2270a3a419b1f9",
+          "trace_id": "c9b351523b924c1fadcaaf5d51fbb441",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.3824855,
+            "status": "completed",
+            "duration_s": 0.5655935
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "c9b351523b924c1fadcaaf5d51fbb441",
+    "request_id": "ed99912cd00d42b28a2270a3a419b1f9",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.3824855,
+      "status": "completed",
+      "duration_s": 0.5655935
+    },
+    "duration_s": 0.6042170840000836,
+    "ttft_s": 0.39597841700015124,
+    "index": 21,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "b2b1dada70424b0aa72ed527fa6e6d7c",
+          "trace_id": "3587c2d8ebac48988a3514b6cd16f8cc",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " NimbusDesk на Linux. [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "b2b1dada70424b0aa72ed527fa6e6d7c",
+          "trace_id": "3587c2d8ebac48988a3514b6cd16f8cc",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.322614542,
+            "status": "completed",
+            "duration_s": 2.046313626
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "3587c2d8ebac48988a3514b6cd16f8cc",
+    "request_id": "b2b1dada70424b0aa72ed527fa6e6d7c",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.322614542,
+      "status": "completed",
+      "duration_s": 2.046313626
+    },
+    "duration_s": 2.086164042000746,
+    "ttft_s": 1.3352898340008323,
+    "index": 22,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "4e40183bfd9448fc8da3ef4f329fd13f",
+          "trace_id": "4bc522ff4d7843bfa6c7f5870be732c8",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней ["
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "public_links v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "4e40183bfd9448fc8da3ef4f329fd13f",
+          "trace_id": "4bc522ff4d7843bfa6c7f5870be732c8",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.599301583,
+            "status": "completed",
+            "duration_s": 2.012184876
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "4bc522ff4d7843bfa6c7f5870be732c8",
+    "request_id": "4e40183bfd9448fc8da3ef4f329fd13f",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.599301583,
+      "status": "completed",
+      "duration_s": 2.012184876
+    },
+    "duration_s": 2.047548834999361,
+    "ttft_s": 0.6124750419994598,
+    "index": 23,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "cf5be6c8ba8b45bcb25b72da1e2db413",
+          "trace_id": "9e1a447d75f94a11b34be08d49261937",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "cf5be6c8ba8b45bcb25b72da1e2db413",
+          "trace_id": "9e1a447d75f94a11b34be08d49261937",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.644935667,
+            "status": "completed",
+            "duration_s": 0.962754667
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "9e1a447d75f94a11b34be08d49261937",
+    "request_id": "cf5be6c8ba8b45bcb25b72da1e2db413",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.644935667,
+      "status": "completed",
+      "duration_s": 0.962754667
+    },
+    "duration_s": 1.0202165430000605,
+    "ttft_s": 0.658883166999658,
+    "index": 24,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "177c60c2ef8b40f8a5e0f9683d5a8a9f",
+          "trace_id": "11ba9aa9c9c640338ce45c1dde07b5f7",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "177c60c2ef8b40f8a5e0f9683d5a8a9f",
+          "trace_id": "11ba9aa9c9c640338ce45c1dde07b5f7",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.364890418,
+            "status": "completed",
+            "duration_s": 1.853531001
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "11ba9aa9c9c640338ce45c1dde07b5f7",
+    "request_id": "177c60c2ef8b40f8a5e0f9683d5a8a9f",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.364890418,
+      "status": "completed",
+      "duration_s": 1.853531001
+    },
+    "duration_s": 1.9695542919998843,
+    "ttft_s": 1.4343286670000452,
+    "index": 25,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "715e916121da4d71ae8b17b69c525d0a",
+          "trace_id": "af761068a899430eb451d8dd2b1be673",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "715e916121da4d71ae8b17b69c525d0a",
+          "trace_id": "af761068a899430eb451d8dd2b1be673",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 65,
+            "cost_rub": 1.5612000000000001,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.437822334,
+            "status": "completed",
+            "duration_s": 1.943522293
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом [aurora_rules v1]. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и максимальный срок её действия составляет 7 дней [public_links v2].",
+    "status": "completed",
+    "trace_id": "af761068a899430eb451d8dd2b1be673",
+    "request_id": "715e916121da4d71ae8b17b69c525d0a",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 65,
+      "cost_rub": 1.5612000000000001,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.437822334,
+      "status": "completed",
+      "duration_s": 1.943522293
+    },
+    "duration_s": 1.9834138759997586,
+    "ttft_s": 0.45054516599975614,
+    "index": 26,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "fceaf0fa630f45c6bffa0ebaef0253a6",
+          "trace_id": "8e0151558b5044a8b683662385e31c15",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Team"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " хранит 30 последних версий одного файла."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "fceaf0fa630f45c6bffa0ebaef0253a6",
+          "trace_id": "8e0151558b5044a8b683662385e31c15",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1293,
+            "output_tokens": 10,
+            "cost_rub": 1.5635999999999999,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.518660417,
+            "status": "completed",
+            "duration_s": 0.824296834
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Team хранит 30 последних версий одного файла.",
+    "status": "completed",
+    "trace_id": "8e0151558b5044a8b683662385e31c15",
+    "request_id": "fceaf0fa630f45c6bffa0ebaef0253a6",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1293,
+      "output_tokens": 10,
+      "cost_rub": 1.5635999999999999,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.518660417,
+      "status": "completed",
+      "duration_s": 0.824296834
+    },
+    "duration_s": 0.8598193750003702,
+    "ttft_s": 0.5336627500000759,
+    "index": 27,
+    "query": "Сколько версий файла хранит Team?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "ef2e60a39a224f2ca69ab24ef9ecbee5",
+          "trace_id": "2f3895dbc2c94bf69fcaf1ac596afb4d",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Запуск"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " от root не требуется для работы с NimbusDesk на Linux. [linux_"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "client v1]"
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "ef2e60a39a224f2ca69ab24ef9ecbee5",
+          "trace_id": "2f3895dbc2c94bf69fcaf1ac596afb4d",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 2,
+            "input_tokens": 2738,
+            "output_tokens": 39,
+            "cost_rub": 3.3324,
+            "retries": 0,
+            "tool_calls": 1,
+            "ttft_s": 1.698938001,
+            "status": "completed",
+            "duration_s": 2.603940585
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Запуск от root не требуется для работы с NimbusDesk на Linux. [linux_client v1]",
+    "status": "completed",
+    "trace_id": "2f3895dbc2c94bf69fcaf1ac596afb4d",
+    "request_id": "ef2e60a39a224f2ca69ab24ef9ecbee5",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 2,
+      "input_tokens": 2738,
+      "output_tokens": 39,
+      "cost_rub": 3.3324,
+      "retries": 0,
+      "tool_calls": 1,
+      "ttft_s": 1.698938001,
+      "status": "completed",
+      "duration_s": 2.603940585
+    },
+    "duration_s": 2.6383173350004654,
+    "ttft_s": 1.7103069600007075,
+    "index": 28,
+    "query": "Нужен ли root для NimbusDesk на Linux?"
+  },
+  {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "84a1565624b24a2ea2ee4c77b690087a",
+          "trace_id": "1c74f2d755744ecfbb38c3d317bd0c1c",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "На"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом. Обмен файлами разрешён"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " пароль, и создавать её может только администратор организации [document_id public_links"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " v2]."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "84a1565624b24a2ea2ee4c77b690087a",
+          "trace_id": "1c74f2d755744ecfbb38c3d317bd0c1c",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1236,
+            "output_tokens": 59,
+            "cost_rub": 1.554,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.367555584,
+            "status": "completed",
+            "duration_s": 1.858337626
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "На тарифном плане Team публичные ссылки технически доступны, но организация Aurora запретила их внутренним правилом. Обмен файлами разрешён через внутренний доступ. Вопрос об исключении рассматривает администратор Aurora. Для любой публичной ссылки требуется пароль, и создавать её может только администратор организации [document_id public_links v2].",
+    "status": "completed",
+    "trace_id": "1c74f2d755744ecfbb38c3d317bd0c1c",
+    "request_id": "84a1565624b24a2ea2ee4c77b690087a",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1236,
+      "output_tokens": 59,
+      "cost_rub": 1.554,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.367555584,
+      "status": "completed",
+      "duration_s": 1.858337626
+    },
+    "duration_s": 1.9196449599994594,
+    "ttft_s": 0.3794938339997316,
+    "index": 29,
+    "query": "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  }
+]

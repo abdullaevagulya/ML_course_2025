@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-07",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-07-2.json",
+  "source_sha256": "f27f721f19b6cf4999077f09f76c36136786b8ecd79b71eb30c1d9d9f0b6205a",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Business получен из обязательного get_account, а не из предположения пользователя."
+}

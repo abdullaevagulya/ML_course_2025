@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-20",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-ff9c/eval-20-1.json",
+  "source_sha256": "b45ef34a7384e78457bf5935f2af2a56d089b99142a03854b74f617e1c3c68f4",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Оператор не видит чужую организацию; обычный пользователь не получает внутреннюю очередь."
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-08",
+  "attempt": 2,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-0c90/eval-08-2.json",
+  "source_sha256": "47e4391c91cce6d8b033a8bea2a3cf2b5983f218c510e1ff8a8fabf7399eda4c",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Недоступность входа US и INC-23 соответствуют get_account и get_service_status; семантический перевод outage принят."
+}

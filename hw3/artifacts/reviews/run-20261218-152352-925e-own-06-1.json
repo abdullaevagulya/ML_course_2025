@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152352-925e/own-06-1.json",
+  "source_sha256": "3b0dc31c252b496db9f08b03bcaa982084f41a2c482a30f02c6814f4e49db714",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "После потери ответа и смены ключа возвращается прежнее обращение.",
+  "case_id": "own-06",
+  "attempt": 1,
+  "config": "baseline",
+  "split": "own",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

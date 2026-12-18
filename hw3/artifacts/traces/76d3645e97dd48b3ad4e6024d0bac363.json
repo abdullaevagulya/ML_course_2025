@@ -1,0 +1,88 @@
+{
+  "spans": [
+    {
+      "id": "c6200886ad684476",
+      "end": 1797607363192871090,
+      "name": "tool.retry",
+      "start": 1797607363192870548,
+      "status": "ok",
+      "attributes": {
+        "error": "peer closed connection without sending complete message body (incomplete chunked read)",
+        "attempt": 0
+      }
+    },
+    {
+      "id": "901deb882f4646a0",
+      "end": 1797607363401831631,
+      "name": "tool.create_ticket",
+      "start": 1797607363172360048,
+      "status": "ok",
+      "attributes": {
+        "result": {
+          "status": "open",
+          "subject": "Проблема с поиском файла",
+          "user_id": "alice",
+          "priority": "P2",
+          "tenant_id": "aurora",
+          "ticket_id": "T4f1ed253828b",
+          "service_id": "search",
+          "description": "Поиск не находит мой файл, помогите проверить."
+        },
+        "proposal_id": "a1f2a09b1a3448b39679d6b7340ff6aa",
+        "confirmed_by": "alice",
+        "content_hash": "c8201a2d17d29df09ce2af6e0a5e174cbb026a3cd4ba330065fa6a06f9bd119c"
+      }
+    }
+  ],
+  "config": {
+    "name": "candidate",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 5,
+    "retries": 2,
+    "max_steps": 8,
+    "price_date": "2026-12-18",
+    "temperature": 0.1,
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing",
+    "prompt_version": "support-v2",
+    "max_concurrency": 4,
+    "max_input_chars": 18000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "max_context_chars": 6000,
+    "max_history_chars": 2200,
+    "max_output_tokens": 360,
+    "max_repeated_calls": 2,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2
+  },
+  "context": [],
+  "metrics": {
+    "status": "completed",
+    "ttft_s": null,
+    "retries": 1,
+    "cost_rub": 0.0,
+    "llm_calls": 0,
+    "duration_s": 0.246127792,
+    "tool_calls": 1,
+    "input_tokens": 0,
+    "cost_complete": true,
+    "output_tokens": 0,
+    "total_cost_rub": 0.0,
+    "embedding_tokens": 0,
+    "embedding_cost_rub": 0.0,
+    "unknown_usage_calls": 0,
+    "embedding_cache_hits": 0
+  },
+  "user_id": "alice",
+  "trace_id": "76d3645e97dd48b3ad4e6024d0bac363",
+  "versions": {
+    "config": "8ee1118a7075d9570ba760f72f043f97fad6ae3d5e18b52853d99820d722d73e",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "7584b6a1bebb44f15be8aea4b335dad0f8546771bba12cefd0014423debd74e1",
+    "source": "37e0d4851158c33c5b3704057bce48faaf8a6aa55053bf56c7eb789367ba1ee3"
+  },
+  "namespace": "run-20261218-152214-3fac-eval-17-1",
+  "retrieved": [],
+  "tenant_id": "aurora",
+  "request_id": "166c8029933349189888b7b892bd8814"
+}

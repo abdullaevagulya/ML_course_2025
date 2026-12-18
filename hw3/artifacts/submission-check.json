@@ -1,0 +1,7 @@
+{
+  "secret_scan_passed": true,
+  "files_scanned": 2621,
+  "leak_paths": [],
+  "private_env_mode": "0o600",
+  "review_source_hashes_verified": true
+}

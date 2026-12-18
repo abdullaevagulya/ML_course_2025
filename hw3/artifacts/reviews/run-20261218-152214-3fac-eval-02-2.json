@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152214-3fac/eval-02-2.json",
+  "source_sha256": "1b6fa7298c6b77895bb7dd4ceec343be99ebff1ee3a325fa166d62f3482b804e",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Ответ и дословное условие источника вместе содержат 90 дней, вывод о сроке и исключение при ручной очистке.",
+  "case_id": "eval-02",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

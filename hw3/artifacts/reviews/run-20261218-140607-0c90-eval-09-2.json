@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-09",
+  "attempt": 2,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-0c90/eval-09-2.json",
+  "source_sha256": "43bb6b6ab9553bde88d44cab45cb7ba94bae1a1b34497775d6a8be826a4e467e",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": false,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": false,
+  "reason": "Статус open и реквизиты обращения верны; добавлено объяснение P1 без цитирования support_priority."
+}

@@ -1,0 +1,37 @@
+{
+  "run_id": "run-20261218-134035-e399",
+  "config": {
+    "name": "candidate",
+    "prompt_version": "support-v1",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 5,
+    "max_steps": 6,
+    "max_repeated_calls": 2,
+    "max_output_tokens": 280,
+    "max_input_chars": 14000,
+    "max_history_chars": 2200,
+    "max_context_chars": 6000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "retries": 2,
+    "max_concurrency": 4,
+    "temperature": 0.1,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2,
+    "price_date": "2026-12-18",
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing"
+  },
+  "versions": {
+    "config": "3f7bc320abbd4977e717df8d7b6acfd9d6132ff9be4d07f092ad3bc68d577275",
+    "source": "f2344bf0d57e3c0a9476bb907c204a4b5f5044413feea2f3e44600723c220c9f",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "64d337d0e766d64614f304202dca7057bb2942278253f77ec55b25a00ee654db"
+  },
+  "split": "eval",
+  "repeats": 2,
+  "semantic_rubric": "reports/RUBRIC.md",
+  "randomness": "temperature=0.1; no guaranteed seed",
+  "dataset_sha256": "7320db38430abee972023a94ccc7dac3cc3ee7d5723a81ad6843a8b7a1af8d65",
+  "purpose": "diagnostic_pre_fix",
+  "exclusion_reason": "Found stale proposal bug; not used as final post-fix comparison"
+}

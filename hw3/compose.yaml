@@ -1,0 +1,65 @@
+name: nimbus-hw3
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.0-pg17@sha256:40b404964359299eefdd5f8518facf1886c562848cf4de13b6eaf91cb70c2b87
+    environment:
+      POSTGRES_DB: nimbus
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Run python3 tools/setup_env.py}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U nimbus -d nimbus"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  domain:
+    build: .
+    command: [uvicorn, app.domain:app, --host, 0.0.0.0, --port, '8001']
+    env_file: .env
+    volumes: ['.:/app:ro']
+    environment:
+      DATABASE_URL: postgresql://nimbus:${DB_PASSWORD}@postgres:5432/nimbus
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8001/health',timeout=2)"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  app:
+    build: .
+    env_file: .env
+    volumes: ['.:/app']
+    environment:
+      DATABASE_URL: postgresql://nimbus:${DB_PASSWORD}@postgres:5432/nimbus
+      DOMAIN_URL: http://domain:8001
+      OTLP_URL: http://jaeger:4318/v1/traces
+    ports: ['127.0.0.1:${APP_PORT:-8083}:8000']
+    depends_on:
+      postgres:
+        condition: service_healthy
+      domain:
+        condition: service_healthy
+      jaeger:
+        condition: service_started
+    healthcheck:
+      test: [CMD, python, -c, "import json,urllib.request; assert json.load(urllib.request.urlopen('http://localhost:8000/health',timeout=2))['status']=='ok'"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+  jaeger:
+    image: jaegertracing/all-in-one:1.76.0@sha256:ab6f1a1f0fb49ea08bcd19f6b84f6081d0d44b364b6de148e1798eb5816bacac
+    environment:
+      COLLECTOR_OTLP_ENABLED: 'true'
+      SPAN_STORAGE_TYPE: badger
+      BADGER_EPHEMERAL: 'false'
+      BADGER_DIRECTORY_VALUE: /badger/data
+      BADGER_DIRECTORY_KEY: /badger/key
+    user: '0'
+    ports: ['127.0.0.1:${TRACE_PORT:-16686}:16686']
+    volumes: [traces:/badger]
+volumes:
+  pgdata:
+  traces:

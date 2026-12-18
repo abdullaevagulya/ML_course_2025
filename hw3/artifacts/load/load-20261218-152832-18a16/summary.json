@@ -1,0 +1,32 @@
+{
+  "config": "baseline",
+  "versions": {
+    "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+    "source": "37e0d4851158c33c5b3704057bce48faaf8a6aa55053bf56c7eb789367ba1ee3",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "7584b6a1bebb44f15be8aea4b335dad0f8546771bba12cefd0014423debd74e1"
+  },
+  "namespace": "load-20261218-152832-18a16",
+  "requests_sha256": "e518ceee1e7122161cc6d1cb36b5336e627fe9706ed0c93f3848dc29f51fe0cd",
+  "concurrency": 8,
+  "requests": 30,
+  "success": 30,
+  "errors": 0,
+  "ttft_p50": 1.794940501000383,
+  "ttft_p95": 2.4699331798001367,
+  "duration_p50": 2.695101918000546,
+  "duration_p95": 3.1684890367499063,
+  "elapsed_s": 10.83761683800003,
+  "throughput_rps": 2.768136246966283,
+  "successful_rps": 2.768136246966283,
+  "cost_rub": 55.66799999999999,
+  "embedding_cost_rub": 0.0,
+  "mix": [
+    "Сколько версий файла хранит Team?",
+    "Нужен ли root для NimbusDesk на Linux?",
+    "Есть ли на Team публичные ссылки и нужен ли пароль?"
+  ],
+  "warmup_count": 3,
+  "p95_warning": "n=30, high sampling uncertainty",
+  "metrics_boundaries": "client POST start through terminal SSE; TTFT only nonempty text; null for no text"
+}

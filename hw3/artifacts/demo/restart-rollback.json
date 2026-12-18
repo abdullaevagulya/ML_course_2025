@@ -1,0 +1,147 @@
+{
+  "namespace": "restart-c4d676bfb4",
+  "switches": [
+    {
+      "requested": "baseline",
+      "actual": "baseline",
+      "history_message_count": 2,
+      "memories": [
+        {
+          "id": "preference",
+          "value": "Linux",
+          "deleted": false,
+          "user_id": "alice",
+          "version": 1
+        }
+      ],
+      "health": {
+        "status": "ok",
+        "postgres": true,
+        "vector": true,
+        "dependencies": {
+          "domain": true,
+          "traces": true
+        },
+        "llm": {
+          "configured": true,
+          "availability": "not probed; use make health-llm (paid)",
+          "mode": "real"
+        },
+        "active_config": "baseline"
+      }
+    },
+    {
+      "requested": "candidate",
+      "actual": "candidate",
+      "history_message_count": 4,
+      "memories": [
+        {
+          "id": "preference",
+          "value": "Linux",
+          "deleted": false,
+          "user_id": "alice",
+          "version": 1
+        }
+      ],
+      "health": {
+        "status": "ok",
+        "postgres": true,
+        "vector": true,
+        "dependencies": {
+          "domain": true,
+          "traces": true
+        },
+        "llm": {
+          "configured": true,
+          "availability": "not probed; use make health-llm (paid)",
+          "mode": "real"
+        },
+        "active_config": "candidate"
+      }
+    },
+    {
+      "requested": "baseline",
+      "actual": "baseline",
+      "history_message_count": 6,
+      "memories": [
+        {
+          "id": "preference",
+          "value": "Linux",
+          "deleted": false,
+          "user_id": "alice",
+          "version": 1
+        }
+      ],
+      "health": {
+        "status": "ok",
+        "postgres": true,
+        "vector": true,
+        "dependencies": {
+          "domain": true,
+          "traces": true
+        },
+        "llm": {
+          "configured": true,
+          "availability": "not probed; use make health-llm (paid)",
+          "mode": "real"
+        },
+        "active_config": "baseline"
+      }
+    }
+  ],
+  "source": "37e0d4851158c33c5b3704057bce48faaf8a6aa55053bf56c7eb789367ba1ee3",
+  "before": [
+    {
+      "type": "meta",
+      "data": {
+        "request_id": "931b0bfa6f3c47a2bd95be784082dfb0",
+        "trace_id": "837f5e1c17f8413099f8d21c02e1e456",
+        "config": "baseline"
+      }
+    },
+    {
+      "type": "text",
+      "data": {
+        "text": "Здравствуйте"
+      }
+    },
+    {
+      "type": "text",
+      "data": {
+        "text": "! Чем помочь"
+      }
+    },
+    {
+      "type": "text",
+      "data": {
+        "text": "?"
+      }
+    },
+    {
+      "type": "done",
+      "data": {
+        "request_id": "931b0bfa6f3c47a2bd95be784082dfb0",
+        "trace_id": "837f5e1c17f8413099f8d21c02e1e456",
+        "status": "completed",
+        "metrics": {
+          "llm_calls": 1,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cost_rub": 0.0,
+          "retries": 0,
+          "tool_calls": 0,
+          "ttft_s": 0.040597375,
+          "status": "completed",
+          "embedding_tokens": 0,
+          "embedding_cost_rub": 0.0,
+          "embedding_cache_hits": 2,
+          "unknown_usage_calls": 0,
+          "cost_complete": true,
+          "duration_s": 0.046507084,
+          "total_cost_rub": 0.0
+        },
+        "proposal": null
+      }
+    }
+  ]
+}

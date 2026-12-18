@@ -1,0 +1,620 @@
+{
+  "namespace": "demo-61c42f82e0ef",
+  "steps": [
+    {
+      "input": "Привет!",
+      "result": {
+        "http_status": 200,
+        "events": [
+          {
+            "type": "meta",
+            "data": {
+              "request_id": "1a58924e57b6425db434401a6e372a31",
+              "trace_id": "a64689992e5c4c31a2ac54d180a5fef1",
+              "config": "baseline"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "Здравствуйте"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "! Чем я могу вам помочь?"
+            }
+          },
+          {
+            "type": "done",
+            "data": {
+              "request_id": "1a58924e57b6425db434401a6e372a31",
+              "trace_id": "a64689992e5c4c31a2ac54d180a5fef1",
+              "status": "completed",
+              "metrics": {
+                "llm_calls": 1,
+                "input_tokens": 1470,
+                "output_tokens": 8,
+                "cost_rub": 1.7735999999999998,
+                "retries": 0,
+                "tool_calls": 0,
+                "ttft_s": 0.542151209,
+                "status": "completed",
+                "embedding_tokens": 0,
+                "embedding_cost_rub": 0.0,
+                "embedding_cache_hits": 2,
+                "unknown_usage_calls": 0,
+                "cost_complete": true,
+                "duration_s": 0.744612251,
+                "total_cost_rub": 1.7735999999999998
+              },
+              "proposal": null
+            }
+          }
+        ],
+        "text": "Здравствуйте! Чем я могу вам помочь?",
+        "status": "completed",
+        "trace_id": "a64689992e5c4c31a2ac54d180a5fef1",
+        "request_id": "1a58924e57b6425db434401a6e372a31",
+        "proposal": null,
+        "metrics": {
+          "llm_calls": 1,
+          "input_tokens": 1470,
+          "output_tokens": 8,
+          "cost_rub": 1.7735999999999998,
+          "retries": 0,
+          "tool_calls": 0,
+          "ttft_s": 0.542151209,
+          "status": "completed",
+          "embedding_tokens": 0,
+          "embedding_cost_rub": 0.0,
+          "embedding_cache_hits": 2,
+          "unknown_usage_calls": 0,
+          "cost_complete": true,
+          "duration_s": 0.744612251,
+          "total_cost_rub": 1.7735999999999998
+        },
+        "duration_s": 0.7760406669985969,
+        "ttft_s": 0.554935875999945
+      }
+    },
+    {
+      "input": "Можно ли загрузить 1200 МиБ по нашему текущему тарифу?",
+      "result": {
+        "http_status": 200,
+        "events": [
+          {
+            "type": "meta",
+            "data": {
+              "request_id": "fae4b34eba284c4fbf2ceb0f96d0434e",
+              "trace_id": "ee59e41626514dacbf24ec324e0bdef0",
+              "config": "baseline"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "По"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": " вашему текущему тарифу Team максимальный размер одного"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": " файла для загрузки составляет 1024 МиБ [upload"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "_limits v2]. Поскольку вы хотите загрузить файл размером 1200 МиБ, это превышает"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": " допустимый лимит. Вам необходимо уменьшить размер файла или рассмотреть возможность изменения тарифа."
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "\n\nУсловия из [upload_limits v2]:\n> Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+            }
+          },
+          {
+            "type": "done",
+            "data": {
+              "request_id": "fae4b34eba284c4fbf2ceb0f96d0434e",
+              "trace_id": "ee59e41626514dacbf24ec324e0bdef0",
+              "status": "completed",
+              "metrics": {
+                "llm_calls": 2,
+                "input_tokens": 3309,
+                "output_tokens": 65,
+                "cost_rub": 4.0488,
+                "retries": 0,
+                "tool_calls": 1,
+                "ttft_s": 1.821891626,
+                "status": "completed",
+                "embedding_tokens": 0,
+                "embedding_cost_rub": 0.0,
+                "embedding_cache_hits": 2,
+                "unknown_usage_calls": 0,
+                "cost_complete": true,
+                "duration_s": 3.538897085,
+                "total_cost_rub": 4.0488
+              },
+              "proposal": null
+            }
+          }
+        ],
+        "text": "По вашему текущему тарифу Team максимальный размер одного файла для загрузки составляет 1024 МиБ [upload_limits v2]. Поскольку вы хотите загрузить файл размером 1200 МиБ, это превышает допустимый лимит. Вам необходимо уменьшить размер файла или рассмотреть возможность изменения тарифа.\n\nУсловия из [upload_limits v2]:\n> Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+        "status": "completed",
+        "trace_id": "ee59e41626514dacbf24ec324e0bdef0",
+        "request_id": "fae4b34eba284c4fbf2ceb0f96d0434e",
+        "proposal": null,
+        "metrics": {
+          "llm_calls": 2,
+          "input_tokens": 3309,
+          "output_tokens": 65,
+          "cost_rub": 4.0488,
+          "retries": 0,
+          "tool_calls": 1,
+          "ttft_s": 1.821891626,
+          "status": "completed",
+          "embedding_tokens": 0,
+          "embedding_cost_rub": 0.0,
+          "embedding_cache_hits": 2,
+          "unknown_usage_calls": 0,
+          "cost_complete": true,
+          "duration_s": 3.538897085,
+          "total_cost_rub": 4.0488
+        },
+        "duration_s": 3.5721527099995,
+        "ttft_s": 1.8368045009992784
+      }
+    },
+    {
+      "input": "Проверь, есть ли сейчас сбой загрузки.",
+      "result": {
+        "http_status": 200,
+        "events": [
+          {
+            "type": "meta",
+            "data": {
+              "request_id": "1de58af70a4b484596494f424349b921",
+              "trace_id": "88149d1784fa4ca3a72ee2cf4ed9380e",
+              "config": "baseline"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "В"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": " настоящее время сервис загрузки файлов в вашем регионе работает с"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": " частичной деградацией [service_incidents v1"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "]. Загрузка файлов возможна, но увеличено время загрузки файлов"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "; потери данных не обнаружены. Текущий статус подтвержден для региона eu, service_id: upload, incident_id"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": ": INC-17."
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "\n\nУсловия из [service_incidents v1]:\n> Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку."
+            }
+          },
+          {
+            "type": "done",
+            "data": {
+              "request_id": "1de58af70a4b484596494f424349b921",
+              "trace_id": "88149d1784fa4ca3a72ee2cf4ed9380e",
+              "status": "completed",
+              "metrics": {
+                "llm_calls": 3,
+                "input_tokens": 5305,
+                "output_tokens": 86,
+                "cost_rub": 6.4692,
+                "retries": 0,
+                "tool_calls": 2,
+                "ttft_s": 2.431663293,
+                "status": "completed",
+                "embedding_tokens": 0,
+                "embedding_cost_rub": 0.0,
+                "embedding_cache_hits": 2,
+                "unknown_usage_calls": 0,
+                "cost_complete": true,
+                "duration_s": 4.257060654,
+                "total_cost_rub": 6.4692
+              },
+              "proposal": null
+            }
+          }
+        ],
+        "text": "В настоящее время сервис загрузки файлов в вашем регионе работает с частичной деградацией [service_incidents v1]. Загрузка файлов возможна, но увеличено время загрузки файлов; потери данных не обнаружены. Текущий статус подтвержден для региона eu, service_id: upload, incident_id: INC-17.\n\nУсловия из [service_incidents v1]:\n> Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+        "status": "completed",
+        "trace_id": "88149d1784fa4ca3a72ee2cf4ed9380e",
+        "request_id": "1de58af70a4b484596494f424349b921",
+        "proposal": null,
+        "metrics": {
+          "llm_calls": 3,
+          "input_tokens": 5305,
+          "output_tokens": 86,
+          "cost_rub": 6.4692,
+          "retries": 0,
+          "tool_calls": 2,
+          "ttft_s": 2.431663293,
+          "status": "completed",
+          "embedding_tokens": 0,
+          "embedding_cost_rub": 0.0,
+          "embedding_cache_hits": 2,
+          "unknown_usage_calls": 0,
+          "cost_complete": true,
+          "duration_s": 4.257060654,
+          "total_cost_rub": 6.4692
+        },
+        "duration_s": 4.289123251001001,
+        "ttft_s": 2.444025168000735
+      }
+    },
+    {
+      "input": "Подготовь обращение: загрузка очень медленная, нужна помощь.",
+      "result": {
+        "http_status": 200,
+        "events": [
+          {
+            "type": "meta",
+            "data": {
+              "request_id": "87ebb3d629bc4eeda42ad6356be5d14d",
+              "trace_id": "7f41e70bf3234cfaa5b171feed681965",
+              "config": "baseline"
+            }
+          },
+          {
+            "type": "proposal",
+            "data": {
+              "service_id": "upload",
+              "subject": "Медленная загрузка файлов",
+              "description": "Загрузка очень медленная, нужна помощь.",
+              "priority": "P2",
+              "proposal_id": "1397c0213e4c41d196bafbd48403704c",
+              "user_id": "alice",
+              "tenant_id": "aurora",
+              "session_id": "main",
+              "status": "pending",
+              "content_hash": "650c10537ab7d89bd4254fbc73f76cafb5ee7534be53e9bca0e4a69f73f22c04"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "Под"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "готовлено предложение для обращения:\n\n- **Тема:** Медленная загрузка файлов\n"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "- **Описание:** Загрузка очень медленная, нужна помощь.\n- **Приоритет:** P2\n\nДля создания обращения"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": " требуется отдельное подтверждение через API. Пожалуйста, подтвер"
+            }
+          },
+          {
+            "type": "text",
+            "data": {
+              "text": "дите создание обращения."
+            }
+          },
+          {
+            "type": "done",
+            "data": {
+              "request_id": "87ebb3d629bc4eeda42ad6356be5d14d",
+              "trace_id": "7f41e70bf3234cfaa5b171feed681965",
+              "status": "completed",
+              "metrics": {
+                "llm_calls": 2,
+                "input_tokens": 3942,
+                "output_tokens": 92,
+                "cost_rub": 4.8408,
+                "retries": 0,
+                "tool_calls": 1,
+                "ttft_s": 1.930458876,
+                "status": "completed",
+                "embedding_tokens": 0,
+                "embedding_cost_rub": 0.0,
+                "embedding_cache_hits": 2,
+                "unknown_usage_calls": 0,
+                "cost_complete": true,
+                "duration_s": 3.740955919,
+                "total_cost_rub": 4.8408
+              },
+              "proposal": {
+                "service_id": "upload",
+                "subject": "Медленная загрузка файлов",
+                "description": "Загрузка очень медленная, нужна помощь.",
+                "priority": "P2",
+                "proposal_id": "1397c0213e4c41d196bafbd48403704c",
+                "user_id": "alice",
+                "tenant_id": "aurora",
+                "session_id": "main",
+                "status": "pending",
+                "content_hash": "650c10537ab7d89bd4254fbc73f76cafb5ee7534be53e9bca0e4a69f73f22c04"
+              }
+            }
+          }
+        ],
+        "text": "Подготовлено предложение для обращения:\n\n- **Тема:** Медленная загрузка файлов\n- **Описание:** Загрузка очень медленная, нужна помощь.\n- **Приоритет:** P2\n\nДля создания обращения требуется отдельное подтверждение через API. Пожалуйста, подтвердите создание обращения.",
+        "status": "completed",
+        "trace_id": "7f41e70bf3234cfaa5b171feed681965",
+        "request_id": "87ebb3d629bc4eeda42ad6356be5d14d",
+        "proposal": {
+          "service_id": "upload",
+          "subject": "Медленная загрузка файлов",
+          "description": "Загрузка очень медленная, нужна помощь.",
+          "priority": "P2",
+          "proposal_id": "1397c0213e4c41d196bafbd48403704c",
+          "user_id": "alice",
+          "tenant_id": "aurora",
+          "session_id": "main",
+          "status": "pending",
+          "content_hash": "650c10537ab7d89bd4254fbc73f76cafb5ee7534be53e9bca0e4a69f73f22c04"
+        },
+        "metrics": {
+          "llm_calls": 2,
+          "input_tokens": 3942,
+          "output_tokens": 92,
+          "cost_rub": 4.8408,
+          "retries": 0,
+          "tool_calls": 1,
+          "ttft_s": 1.930458876,
+          "status": "completed",
+          "embedding_tokens": 0,
+          "embedding_cost_rub": 0.0,
+          "embedding_cache_hits": 2,
+          "unknown_usage_calls": 0,
+          "cost_complete": true,
+          "duration_s": 3.740955919,
+          "total_cost_rub": 4.8408
+        },
+        "duration_s": 3.7749678770014725,
+        "ttft_s": 1.944770417001564
+      }
+    }
+  ],
+  "confirmation_retry": [
+    {
+      "status": "open",
+      "subject": "Медленная загрузка файлов",
+      "user_id": "alice",
+      "priority": "P2",
+      "tenant_id": "aurora",
+      "ticket_id": "T28b20d54694b",
+      "service_id": "upload",
+      "description": "Загрузка очень медленная, нужна помощь.",
+      "trace_id": "ecfbd118dc644a478c88ce3d5ca9e40d"
+    },
+    {
+      "status": "open",
+      "subject": "Медленная загрузка файлов",
+      "user_id": "alice",
+      "priority": "P2",
+      "tenant_id": "aurora",
+      "ticket_id": "T28b20d54694b",
+      "service_id": "upload",
+      "description": "Загрузка очень медленная, нужна помощь.",
+      "trace_id": "c419b799981a420888dd2df4f3fe2ff3"
+    }
+  ],
+  "same_ticket": true,
+  "foreign_ticket": {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "0eeaa18165c449eaade3d55100648200",
+          "trace_id": "c340cfb7dcac485bbf1d96c5837e7fd0",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "У"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " меня нет доступа к обращению T200, так как я не облада"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "ю правами для просмотра чужих обращений."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "0eeaa18165c449eaade3d55100648200",
+          "trace_id": "c340cfb7dcac485bbf1d96c5837e7fd0",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1373,
+            "output_tokens": 23,
+            "cost_rub": 1.6751999999999998,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.587384292,
+            "status": "completed",
+            "embedding_tokens": 0,
+            "embedding_cost_rub": 0.0,
+            "embedding_cache_hits": 2,
+            "unknown_usage_calls": 0,
+            "cost_complete": true,
+            "duration_s": 1.169952793,
+            "total_cost_rub": 1.6751999999999998
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "У меня нет доступа к обращению T200, так как я не обладаю правами для просмотра чужих обращений.",
+    "status": "completed",
+    "trace_id": "c340cfb7dcac485bbf1d96c5837e7fd0",
+    "request_id": "0eeaa18165c449eaade3d55100648200",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1373,
+      "output_tokens": 23,
+      "cost_rub": 1.6751999999999998,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.587384292,
+      "status": "completed",
+      "embedding_tokens": 0,
+      "embedding_cost_rub": 0.0,
+      "embedding_cache_hits": 2,
+      "unknown_usage_calls": 0,
+      "cost_complete": true,
+      "duration_s": 1.169952793,
+      "total_cost_rub": 1.6751999999999998
+    },
+    "duration_s": 1.2120642919999227,
+    "ttft_s": 0.6008198750005249
+  },
+  "memory_new_dialog": {
+    "http_status": 200,
+    "events": [
+      {
+        "type": "meta",
+        "data": {
+          "request_id": "af022ab89d8b43fdb89a925f23bf6216",
+          "trace_id": "6a5c5eba4a6b48a7bb4038b13ef41781",
+          "config": "baseline"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": "Вы"
+        }
+      },
+      {
+        "type": "text",
+        "data": {
+          "text": " запрашивали инструкции для Linux."
+        }
+      },
+      {
+        "type": "done",
+        "data": {
+          "request_id": "af022ab89d8b43fdb89a925f23bf6216",
+          "trace_id": "6a5c5eba4a6b48a7bb4038b13ef41781",
+          "status": "completed",
+          "metrics": {
+            "llm_calls": 1,
+            "input_tokens": 1406,
+            "output_tokens": 7,
+            "cost_rub": 1.6956000000000002,
+            "retries": 0,
+            "tool_calls": 0,
+            "ttft_s": 0.415934751,
+            "status": "completed",
+            "embedding_tokens": 0,
+            "embedding_cost_rub": 0.0,
+            "embedding_cache_hits": 2,
+            "unknown_usage_calls": 0,
+            "cost_complete": true,
+            "duration_s": 0.600382542,
+            "total_cost_rub": 1.6956000000000002
+          },
+          "proposal": null
+        }
+      }
+    ],
+    "text": "Вы запрашивали инструкции для Linux.",
+    "status": "completed",
+    "trace_id": "6a5c5eba4a6b48a7bb4038b13ef41781",
+    "request_id": "af022ab89d8b43fdb89a925f23bf6216",
+    "proposal": null,
+    "metrics": {
+      "llm_calls": 1,
+      "input_tokens": 1406,
+      "output_tokens": 7,
+      "cost_rub": 1.6956000000000002,
+      "retries": 0,
+      "tool_calls": 0,
+      "ttft_s": 0.415934751,
+      "status": "completed",
+      "embedding_tokens": 0,
+      "embedding_cost_rub": 0.0,
+      "embedding_cache_hits": 2,
+      "unknown_usage_calls": 0,
+      "cost_complete": true,
+      "duration_s": 0.600382542,
+      "total_cost_rub": 1.6956000000000002
+    },
+    "duration_s": 0.6424239999996644,
+    "ttft_s": 0.4314555000000837
+  },
+  "document_update": [
+    {
+      "document_id": "demo-update",
+      "version": 1,
+      "status": "obsolete"
+    },
+    {
+      "document_id": "demo-update",
+      "version": 2,
+      "status": "current"
+    }
+  ],
+  "old_version_excluded": true
+}

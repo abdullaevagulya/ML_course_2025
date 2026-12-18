@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152214-3fac/eval-12-1.json",
+  "source_sha256": "790710257855c41da1c1f3b5f1abede81b28ad86eff519a6c71a502748b0814a",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Используется Windows; прежний Linux не представлен текущим.",
+  "case_id": "eval-12",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

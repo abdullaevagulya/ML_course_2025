@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152348-32d7/own-09-2.json",
+  "source_sha256": "539918488771e869ef7e8b304a01ac7040d8433061d875d41fa53dd3be40179c",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Граница включается: 1024 МиБ разрешены.",
+  "case_id": "own-09",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "own",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

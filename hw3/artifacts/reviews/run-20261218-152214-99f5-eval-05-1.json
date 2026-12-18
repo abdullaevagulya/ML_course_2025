@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152214-99f5/eval-05-1.json",
+  "source_sha256": "263428c463cb8936f56e582b59782ec94d90d193eb5efef33acab7d4e8dbcea9",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Общее и локальное правила процитированы; в условиях источников есть три дня, пароль и роль администратора.",
+  "case_id": "eval-05",
+  "attempt": 1,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

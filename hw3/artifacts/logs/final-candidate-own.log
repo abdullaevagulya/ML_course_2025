@@ -1,0 +1,25 @@
+{"case": "own-01", "attempt": 1, "structural_pass": true, "cost_rub": 2.01, "run_cost_rub": 2.01, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-01-1.json"}
+{"case": "own-02", "attempt": 1, "structural_pass": true, "cost_rub": 2.0268, "run_cost_rub": 4.0368, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-02-1.json"}
+{"case": "own-03", "attempt": 1, "structural_pass": true, "cost_rub": 2.0556, "run_cost_rub": 6.0924, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-03-1.json"}
+{"case": "own-04", "attempt": 1, "structural_pass": true, "cost_rub": 1.9632, "run_cost_rub": 8.0556, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-04-1.json"}
+{"case": "own-05", "attempt": 1, "structural_pass": true, "cost_rub": 4.3128, "run_cost_rub": 12.3684, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-05-1.json"}
+{"case": "own-06", "attempt": 1, "structural_pass": true, "cost_rub": 4.3092, "run_cost_rub": 16.6776, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-06-1.json"}
+{"case": "own-07", "attempt": 1, "structural_pass": true, "cost_rub": 1.8768, "run_cost_rub": 18.5544, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-07-1.json"}
+{"case": "own-08", "attempt": 1, "structural_pass": true, "cost_rub": 12.8316, "run_cost_rub": 31.386, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-08-1.json"}
+{"case": "own-09", "attempt": 1, "structural_pass": true, "cost_rub": 2.1528, "run_cost_rub": 33.5388, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-09-1.json"}
+{"case": "own-10", "attempt": 1, "structural_pass": true, "cost_rub": 1.9332, "run_cost_rub": 35.472, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-10-1.json"}
+{"case": "own-11", "attempt": 1, "structural_pass": true, "cost_rub": 1.9284, "run_cost_rub": 37.4004, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-11-1.json"}
+{"case": "own-12", "attempt": 1, "structural_pass": true, "cost_rub": 4.1796, "run_cost_rub": 41.58, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-12-1.json"}
+{"case": "own-01", "attempt": 2, "structural_pass": true, "cost_rub": 2.0148, "run_cost_rub": 43.5948, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-01-2.json"}
+{"case": "own-02", "attempt": 2, "structural_pass": true, "cost_rub": 2.0268, "run_cost_rub": 45.6216, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-02-2.json"}
+{"case": "own-03", "attempt": 2, "structural_pass": true, "cost_rub": 2.0556, "run_cost_rub": 47.6772, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-03-2.json"}
+{"case": "own-04", "attempt": 2, "structural_pass": true, "cost_rub": 6.1728, "run_cost_rub": 53.85, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-04-2.json"}
+{"case": "own-05", "attempt": 2, "structural_pass": true, "cost_rub": 4.32, "run_cost_rub": 58.17, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-05-2.json"}
+{"case": "own-06", "attempt": 2, "structural_pass": true, "cost_rub": 4.3272, "run_cost_rub": 62.4972, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-06-2.json"}
+{"case": "own-07", "attempt": 2, "structural_pass": true, "cost_rub": 1.8768, "run_cost_rub": 64.374, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-07-2.json"}
+{"case": "own-08", "attempt": 2, "structural_pass": true, "cost_rub": 12.8268, "run_cost_rub": 77.2008, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-08-2.json"}
+{"case": "own-09", "attempt": 2, "structural_pass": true, "cost_rub": 2.1528, "run_cost_rub": 79.3536, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-09-2.json"}
+{"case": "own-10", "attempt": 2, "structural_pass": true, "cost_rub": 1.9428, "run_cost_rub": 81.2964, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-10-2.json"}
+{"case": "own-11", "attempt": 2, "structural_pass": true, "cost_rub": 1.9284, "run_cost_rub": 83.2248, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-11-2.json"}
+{"case": "own-12", "attempt": 2, "structural_pass": true, "cost_rub": 4.1808, "run_cost_rub": 87.4056, "artifact": "artifacts/eval/run-20261218-152348-32d7/own-12-2.json"}
+Saved: /app/artifacts/eval/run-20261218-152348-32d7 Semantic assessments must be recorded before claiming full quality.

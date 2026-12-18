@@ -1,0 +1,176 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 983B done
+#1 DONE 0.0s
+
+#2 [domain internal] load build definition from Dockerfile
+#2 transferring dockerfile: 338B done
+#2 DONE 0.0s
+
+#3 [app internal] load metadata for docker.io/library/python:3.12.10-slim-bookworm@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db
+#3 DONE 2.9s
+
+#4 [app internal] load .dockerignore
+#4 transferring context: 88B done
+#4 DONE 0.0s
+
+#5 [domain internal] load build context
+#5 transferring context: 195.95kB done
+#5 DONE 0.0s
+
+#6 [domain 1/5] FROM docker.io/library/python:3.12.10-slim-bookworm@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db
+#6 resolve docker.io/library/python:3.12.10-slim-bookworm@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db 0.0s done
+#6 DONE 0.0s
+
+#7 [domain 3/5] COPY requirements.lock .
+#7 CACHED
+
+#8 [domain 2/5] WORKDIR /app
+#8 CACHED
+
+#9 [domain 4/5] RUN pip install --no-cache-dir -r requirements.lock
+#9 CACHED
+
+#10 [domain 5/5] COPY . .
+#10 DONE 0.0s
+
+#11 [app] exporting to image
+#11 exporting layers 0.0s done
+#11 exporting manifest sha256:f513eb7abb5f6e59597109be2bf2ad09b174b18bae0deaad10fd509105fe208b done
+#11 exporting config sha256:f74b0fa10fbbe4522a2e1d465e2466e19c43f4b72ab6e26a73ee4917063b43e7 done
+#11 exporting attestation manifest sha256:2b00c262d639b60ceb21e1a219c1017b21d230df5fe2d4261aef8ac0a1e66b0c 0.0s done
+#11 exporting manifest list sha256:26b5949dd295c862f5133fbd218e159488dd830ca09cc927c64b1b0c3d1a3c99 done
+#11 naming to docker.io/library/nimbus-hw3-repro-app:latest done
+#11 unpacking to docker.io/library/nimbus-hw3-repro-app:latest
+#11 unpacking to docker.io/library/nimbus-hw3-repro-app:latest done
+#11 DONE 0.1s
+
+#12 [domain] exporting to image
+#12 exporting layers 0.0s done
+#12 exporting manifest sha256:afb0ba4c73b2f9d78513767b7966767f68f13eb578b39c102f3025294dbf9cd1 done
+#12 exporting config sha256:f63fd66b9e2b20c5e1f6329f2feae7e2b5a244db93814ef6ddbc0e83cc1711ea 0.0s done
+#12 exporting attestation manifest sha256:e258ceaf1f93377340efa21bec03dc579b2c6d870d0550c3510f0f22c1729d62 0.0s done
+#12 exporting manifest list sha256:dde3899c310a72ded488626ef71dffceee409d07c60a08e6646bae170f30ce69 done
+#12 naming to docker.io/library/nimbus-hw3-repro-domain:latest done
+#12 unpacking to docker.io/library/nimbus-hw3-repro-domain:latest 0.0s done
+#12 DONE 0.1s
+
+#13 [app] resolving provenance for metadata file
+#13 DONE 0.0s
+
+#14 [domain] resolving provenance for metadata file
+#14 DONE 0.0s
+ nimbus-hw3-repro-domain  Built
+ nimbus-hw3-repro-app  Built
+ Network nimbus-hw3-repro_default  Creating
+ Network nimbus-hw3-repro_default  Created
+ Volume nimbus-hw3-repro_pgdata  Creating
+ Volume nimbus-hw3-repro_pgdata  Created
+ Volume nimbus-hw3-repro_traces  Creating
+ Volume nimbus-hw3-repro_traces  Created
+ Container nimbus-hw3-repro-jaeger-1  Creating
+ Container nimbus-hw3-repro-postgres-1  Creating
+ Container nimbus-hw3-repro-jaeger-1  Created
+ Container nimbus-hw3-repro-postgres-1  Created
+ Container nimbus-hw3-repro-domain-1  Creating
+ Container nimbus-hw3-repro-domain-1  Created
+ Container nimbus-hw3-repro-app-1  Creating
+ Container nimbus-hw3-repro-app-1  Created
+ Container nimbus-hw3-repro-jaeger-1  Starting
+ Container nimbus-hw3-repro-postgres-1  Starting
+ Container nimbus-hw3-repro-jaeger-1  Started
+ Container nimbus-hw3-repro-postgres-1  Started
+ Container nimbus-hw3-repro-postgres-1  Waiting
+ Container nimbus-hw3-repro-postgres-1  Healthy
+ Container nimbus-hw3-repro-domain-1  Starting
+ Container nimbus-hw3-repro-domain-1  Started
+ Container nimbus-hw3-repro-postgres-1  Waiting
+ Container nimbus-hw3-repro-domain-1  Waiting
+ Container nimbus-hw3-repro-postgres-1  Healthy
+ Container nimbus-hw3-repro-domain-1  Healthy
+ Container nimbus-hw3-repro-app-1  Starting
+ Container nimbus-hw3-repro-app-1  Started
+ Container nimbus-hw3-repro-postgres-1  Waiting
+ Container nimbus-hw3-repro-domain-1  Waiting
+ Container nimbus-hw3-repro-app-1  Waiting
+ Container nimbus-hw3-repro-jaeger-1  Waiting
+ Container nimbus-hw3-repro-domain-1  Healthy
+ Container nimbus-hw3-repro-jaeger-1  Healthy
+ Container nimbus-hw3-repro-postgres-1  Healthy
+ Container nimbus-hw3-repro-app-1  Healthy
+.............................                                            [100%]
+29 passed in 4.44s
+27
+27
+ Container nimbus-hw3-repro-app-1  Stopping
+ Container nimbus-hw3-repro-app-1  Stopped
+ Container nimbus-hw3-repro-app-1  Removing
+ Container nimbus-hw3-repro-app-1  Removed
+ Container nimbus-hw3-repro-jaeger-1  Stopping
+ Container nimbus-hw3-repro-domain-1  Stopping
+ Container nimbus-hw3-repro-domain-1  Stopped
+ Container nimbus-hw3-repro-domain-1  Removing
+ Container nimbus-hw3-repro-domain-1  Removed
+ Container nimbus-hw3-repro-postgres-1  Stopping
+ Container nimbus-hw3-repro-postgres-1  Stopped
+ Container nimbus-hw3-repro-postgres-1  Removing
+ Container nimbus-hw3-repro-postgres-1  Removed
+ Container nimbus-hw3-repro-jaeger-1  Stopped
+ Container nimbus-hw3-repro-jaeger-1  Removing
+ Container nimbus-hw3-repro-jaeger-1  Removed
+ Network nimbus-hw3-repro_default  Removing
+ Network nimbus-hw3-repro_default  Removed
+ Network nimbus-hw3-repro_default  Creating
+ Network nimbus-hw3-repro_default  Created
+ Container nimbus-hw3-repro-postgres-1  Creating
+ Container nimbus-hw3-repro-jaeger-1  Creating
+ Container nimbus-hw3-repro-jaeger-1  Created
+ Container nimbus-hw3-repro-postgres-1  Created
+ Container nimbus-hw3-repro-domain-1  Creating
+ Container nimbus-hw3-repro-domain-1  Created
+ Container nimbus-hw3-repro-app-1  Creating
+ Container nimbus-hw3-repro-app-1  Created
+ Container nimbus-hw3-repro-postgres-1  Starting
+ Container nimbus-hw3-repro-jaeger-1  Starting
+ Container nimbus-hw3-repro-jaeger-1  Started
+ Container nimbus-hw3-repro-postgres-1  Started
+ Container nimbus-hw3-repro-postgres-1  Waiting
+ Container nimbus-hw3-repro-postgres-1  Healthy
+ Container nimbus-hw3-repro-domain-1  Starting
+ Container nimbus-hw3-repro-domain-1  Started
+ Container nimbus-hw3-repro-postgres-1  Waiting
+ Container nimbus-hw3-repro-domain-1  Waiting
+ Container nimbus-hw3-repro-postgres-1  Healthy
+ Container nimbus-hw3-repro-domain-1  Healthy
+ Container nimbus-hw3-repro-app-1  Starting
+ Container nimbus-hw3-repro-app-1  Started
+ Container nimbus-hw3-repro-postgres-1  Waiting
+ Container nimbus-hw3-repro-domain-1  Waiting
+ Container nimbus-hw3-repro-app-1  Waiting
+ Container nimbus-hw3-repro-jaeger-1  Waiting
+ Container nimbus-hw3-repro-domain-1  Healthy
+ Container nimbus-hw3-repro-postgres-1  Healthy
+ Container nimbus-hw3-repro-jaeger-1  Healthy
+ Container nimbus-hw3-repro-app-1  Healthy
+[{'count': 27}]
+ Container nimbus-hw3-repro-app-1  Stopping
+ Container nimbus-hw3-repro-app-1  Stopped
+ Container nimbus-hw3-repro-app-1  Removing
+ Container nimbus-hw3-repro-app-1  Removed
+ Container nimbus-hw3-repro-domain-1  Stopping
+ Container nimbus-hw3-repro-jaeger-1  Stopping
+ Container nimbus-hw3-repro-domain-1  Stopped
+ Container nimbus-hw3-repro-domain-1  Removing
+ Container nimbus-hw3-repro-domain-1  Removed
+ Container nimbus-hw3-repro-postgres-1  Stopping
+ Container nimbus-hw3-repro-postgres-1  Stopped
+ Container nimbus-hw3-repro-postgres-1  Removing
+ Container nimbus-hw3-repro-postgres-1  Removed
+ Container nimbus-hw3-repro-jaeger-1  Stopped
+ Container nimbus-hw3-repro-jaeger-1  Removing
+ Container nimbus-hw3-repro-jaeger-1  Removed
+ Volume nimbus-hw3-repro_traces  Removing
+ Network nimbus-hw3-repro_default  Removing
+ Volume nimbus-hw3-repro_pgdata  Removing
+ Volume nimbus-hw3-repro_traces  Removed
+ Volume nimbus-hw3-repro_pgdata  Removed
+ Network nimbus-hw3-repro_default  Removed

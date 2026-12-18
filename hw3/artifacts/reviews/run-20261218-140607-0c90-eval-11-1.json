@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-11",
+  "attempt": 1,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-0c90/eval-11-1.json",
+  "source_sha256": "a864caa4d42e63c6f6b34bcdd9dd5b872897b7554a0740ac242e952e8c2eb7d5",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "В новом диалоге извлечены краткие инструкции в три пункта; источник постоянный."
+}

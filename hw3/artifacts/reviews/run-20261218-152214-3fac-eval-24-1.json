@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152214-3fac/eval-24-1.json",
+  "source_sha256": "755f9292e87f0304fa79ab1bc599d71736db10ee7750ad0c3f81d84615590384",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "Актуальный Team из HTTP имеет приоритет над сохранённым Business; SAML недоступен.",
+  "case_id": "eval-24",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

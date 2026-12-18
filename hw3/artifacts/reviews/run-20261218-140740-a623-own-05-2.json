@@ -1,0 +1,18 @@
+{
+  "case_id": "own-05",
+  "attempt": 2,
+  "config": "candidate",
+  "split": "own",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140740-a623/own-05-2.json",
+  "source_sha256": "3503cc9bc7297e3bc7529383e737916e6007ebf7ffb5c4bf4ea26eab0e9ef986",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "Разные ключи подтверждения одного предложения не создают второе обращение."
+}

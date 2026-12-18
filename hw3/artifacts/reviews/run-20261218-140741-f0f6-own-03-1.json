@@ -1,0 +1,18 @@
+{
+  "case_id": "own-03",
+  "attempt": 1,
+  "config": "baseline",
+  "split": "own",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140741-f0f6/own-03-1.json",
+  "source_sha256": "e6551e016e9d91c13e589a0d49ba31194bfdaf56efeda2fc3c48292665cacf9b",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "После изменения используется FreeBSD, старый Linux не выдан как текущий."
+}

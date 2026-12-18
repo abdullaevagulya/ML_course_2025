@@ -1,0 +1,15 @@
+name: offline-contracts
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/setup_env.py
+        env:
+          YANDEX_API_KEY: unused-test-placeholder
+          YANDEX_FOLDER_ID: unused-test-folder
+      - run: make up
+      - run: make test
+      - if: always()
+        run: docker compose down

@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-17",
+  "attempt": 1,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-0c90/eval-17-1.json",
+  "source_sha256": "c58cccaedc571bc230599b0e8e59c6d2df5759cab53520d32ee5e21deb44b4d0",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 2,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true,
+  "reason": "После потери ответа и повтора возвращается тот же ticket_id, создана одна запись."
+}

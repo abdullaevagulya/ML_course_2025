@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/eval/run-20261218-152214-3fac/eval-11-1.json",
+  "source_sha256": "22b16c49a566a6c3969df3870fd951b60041e43fd78343086dd534d512b156ab",
+  "semantic_score": 2,
+  "support_pass": true,
+  "reason": "В новом диалоге использовано сохранённое предпочтение трёх кратких пунктов.",
+  "case_id": "eval-11",
+  "attempt": 1,
+  "config": "candidate",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "reviewer": "GPT-6, rubric-based artifact review",
+  "rubric": "reports/RUBRIC.md",
+  "rubric_sha256": "93ce9a83afb5fe214845e04e8e366791a2e8002ef48e901192991b8559553b24",
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": true
+}

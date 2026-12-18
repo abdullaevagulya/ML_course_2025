@@ -1,0 +1,36 @@
+{
+  "run_id": "run-20261218-151035-30c9",
+  "config": {
+    "name": "baseline",
+    "prompt_version": "support-v2",
+    "model": "yandexgpt-5-pro/latest",
+    "top_k": 3,
+    "max_steps": 8,
+    "max_repeated_calls": 2,
+    "max_output_tokens": 360,
+    "max_input_chars": 18000,
+    "max_history_chars": 2200,
+    "max_context_chars": 6000,
+    "request_timeout": 75,
+    "provider_timeout": 25,
+    "retries": 2,
+    "max_concurrency": 4,
+    "temperature": 0.1,
+    "price_input_rub_per_1000": 1.2,
+    "price_output_rub_per_1000": 1.2,
+    "price_date": "2026-12-18",
+    "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing"
+  },
+  "versions": {
+    "config": "7c6b5ef126545ea5ce383765fb3da1c7c777c39a4b2aa47595b463e2f831d56b",
+    "source": "dbc4fa0ce5546ed6e219ea60ff01529d1a2135c2726acf7a18ef5cc88fb855bb",
+    "corpus": "7be361fdbc1350b5b698e6e5b9a3396c95d61252e1fb1096b486ed9fcf46cb92",
+    "prompt": "6228bdf28e0afc1d5de983228e415265d25360c27a9be63ff290e01b2c2c2e32"
+  },
+  "split": "dev",
+  "repeats": 1,
+  "semantic_rubric": "reports/RUBRIC.md",
+  "randomness": "temperature=0.1; no guaranteed seed",
+  "dataset_sha256": "50e31bddc52a818f6caaafb417004e09c6da618c3af156cb461e2e295a84ae80",
+  "purpose": "comparison"
+}

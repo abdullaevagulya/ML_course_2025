@@ -1,0 +1,66 @@
+{
+  "project": "nimbus-hw3-repro",
+  "fresh_volumes": true,
+  "paid_model_calls": false,
+  "steps": [
+    {
+      "command": [
+        "up",
+        "-d",
+        "--build",
+        "--wait"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "exec",
+        "-T",
+        "app",
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "exec",
+        "-T",
+        "app",
+        "python",
+        "-c",
+        "import asyncio; from app import rag; print(asyncio.run(rag.seed('mock'))); print(asyncio.run(rag.seed('mock')))"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "down"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "up",
+        "-d",
+        "--wait"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "exec",
+        "-T",
+        "app",
+        "python",
+        "-c",
+        "from app import db; print(db.query('SELECT count(*) AS count FROM agent.chunks')); assert db.query('SELECT count(*) AS count FROM agent.chunks')[0]['count']==27"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "passed": true
+}

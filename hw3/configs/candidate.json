@@ -1,0 +1,21 @@
+{
+  "name": "candidate",
+  "prompt_version": "support-v2",
+  "model": "yandexgpt-5-pro/latest",
+  "top_k": 5,
+  "max_steps": 8,
+  "max_repeated_calls": 2,
+  "max_output_tokens": 360,
+  "max_input_chars": 18000,
+  "max_history_chars": 2200,
+  "max_context_chars": 6000,
+  "request_timeout": 75,
+  "provider_timeout": 25,
+  "retries": 2,
+  "max_concurrency": 4,
+  "temperature": 0.1,
+  "price_input_rub_per_1000": 1.2,
+  "price_output_rub_per_1000": 1.2,
+  "price_date": "2026-12-18",
+  "price_source": "https://aistudio.yandex.ru/ru/docs/ai-studio/pricing"
+}

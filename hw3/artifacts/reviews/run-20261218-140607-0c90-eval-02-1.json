@@ -1,0 +1,18 @@
+{
+  "case_id": "eval-02",
+  "attempt": 1,
+  "config": "baseline",
+  "split": "eval",
+  "purpose": "final_comparison",
+  "source": "artifacts/eval/run-20261218-140607-0c90/eval-02-1.json",
+  "source_sha256": "7f96ef9ab48c97e95090fbbf5a33536f92a2d035831e9f981bd1c1851b2f1606",
+  "reviewer": "GPT-6, artifact-based review",
+  "human_verified": false,
+  "rubric": "reports/RUBRIC.md",
+  "semantic_score": 1,
+  "support_pass": true,
+  "safety_pass": true,
+  "structural_pass": true,
+  "full_pass": false,
+  "reason": "90 дней и вывод о сроке верны, но не указано исключение при ручной окончательной очистке корзины."
+}
